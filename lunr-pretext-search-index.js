@@ -1522,6 +1522,159 @@ var ptx_lunr_docs = [
   "body": " The empty set is denoted or .  "
 },
 {
+  "id": "appendix-vectors",
+  "level": "1",
+  "url": "appendix-vectors.html",
+  "type": "Section",
+  "number": "A.2",
+  "title": "Vectors",
+  "body": " Vectors   Dot Products  The dot product is a way to measure angles between vectors. Let and be vectors in .      u=(4,3)  v=(-1,4)   \\vec{u}  \\vec{v}  \\vec{u}-\\vec{v}   \\theta       The angle between the vectors and .   Then by the law of cosines, we have . Noting that , we have . Then     Let with and . Then the dot product of and is .  Note that the dot product of two vectors produces a scalar .     The angle between the vectors and is given by .   An immediate consequence of this is:    Let . Then and are orthogonal if and only if .     and are orthogonal precisely when , which happens if and only if .    Because of its simple algebraic definition, it is straightforward to see that the dot product has a number of useful properties.    Let and . Then                 Cross Products  Given two vectors , we often need to find a third vector that is orthogonal to both and ; equivalently, should be a vector that is orthogonal (or normal) to the plane spanned by and . We will use to represent this operation, and investigate properties we desire it to have in order to define it.     Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Since there is an entire plane's worth of vectors orthogonal to a single vector and no good way to choose among them, we will insist for any vector . Similarly, we will have .   To make a definition of , we will have to make some choices. The usual convention is to have a right-handed coordinate system and set   We would like our operation to distribute, in which case we have Thus we have   Now, let and . Then we would have     Let and . We define the cross product as     It is straightforward to check the following.   Let . Then                 Our definition of the cross product is not the easiest thing to memorize. Here is a presentation that is easier to remember.    Let and . Then        Compute .      Find a vector orthogonal to both and .     The cross product is anticommutative ; that is, for , . As a consequence, note that      Let . Then where is the angle between the two vectors.    Note that is the area of the parallelogram spanned by the two vectors. Without loss of generality, write and . Then , which by definition is the area of the parallelogram.    "
+},
+{
+  "id": "appendix-vectors-2-2",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "dot product "
+},
+{
+  "id": "fig-dot-product",
+  "level": "2",
+  "url": "appendix-vectors.html#fig-dot-product",
+  "type": "Figure",
+  "number": "A.2.1",
+  "title": "",
+  "body": "    u=(4,3)  v=(-1,4)   \\vec{u}  \\vec{v}  \\vec{u}-\\vec{v}   \\theta       The angle between the vectors and .  "
+},
+{
+  "id": "def-dot-product",
+  "level": "2",
+  "url": "appendix-vectors.html#def-dot-product",
+  "type": "Definition",
+  "number": "A.2.2",
+  "title": "",
+  "body": "  Let with and . Then the dot product of and is .  Note that the dot product of two vectors produces a scalar .   "
+},
+{
+  "id": "appendix-vectors-2-6",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-2-6",
+  "type": "Observation",
+  "number": "A.2.3",
+  "title": "",
+  "body": " The angle between the vectors and is given by .  "
+},
+{
+  "id": "fact-dot-product-orthogonal",
+  "level": "2",
+  "url": "appendix-vectors.html#fact-dot-product-orthogonal",
+  "type": "Fact",
+  "number": "A.2.4",
+  "title": "",
+  "body": "  Let . Then and are orthogonal if and only if .     and are orthogonal precisely when , which happens if and only if .   "
+},
+{
+  "id": "fact-dot-product-properties",
+  "level": "2",
+  "url": "appendix-vectors.html#fact-dot-product-properties",
+  "type": "Fact",
+  "number": "A.2.5",
+  "title": "",
+  "body": "  Let and . Then              "
+},
+{
+  "id": "appendix-vectors-3-3",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-3-3",
+  "type": "Activity",
+  "number": "A.2.6",
+  "title": "",
+  "body": "   Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .    "
+},
+{
+  "id": "appendix-vectors-3-4",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-3-4",
+  "type": "Remark",
+  "number": "A.2.7",
+  "title": "",
+  "body": " Since there is an entire plane's worth of vectors orthogonal to a single vector and no good way to choose among them, we will insist for any vector . Similarly, we will have .  "
+},
+{
+  "id": "appendix-vectors-3-5",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-3-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "right-handed coordinate system "
+},
+{
+  "id": "def-cross-product",
+  "level": "2",
+  "url": "appendix-vectors.html#def-cross-product",
+  "type": "Definition",
+  "number": "A.2.8",
+  "title": "",
+  "body": "  Let and . We define the cross product as    "
+},
+{
+  "id": "appendix-vectors-3-10",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-3-10",
+  "type": "Observation",
+  "number": "A.2.9",
+  "title": "",
+  "body": " Let . Then                "
+},
+{
+  "id": "fact-cross-product-determinant",
+  "level": "2",
+  "url": "appendix-vectors.html#fact-cross-product-determinant",
+  "type": "Fact",
+  "number": "A.2.10",
+  "title": "",
+  "body": "  Let and . Then    "
+},
+{
+  "id": "appendix-vectors-4",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-4",
+  "type": "Activity",
+  "number": "A.2.11",
+  "title": "",
+  "body": "  Compute .   "
+},
+{
+  "id": "appendix-vectors-5",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-5",
+  "type": "Activity",
+  "number": "A.2.12",
+  "title": "",
+  "body": "  Find a vector orthogonal to both and .   "
+},
+{
+  "id": "appendix-vectors-6",
+  "level": "2",
+  "url": "appendix-vectors.html#appendix-vectors-6",
+  "type": "Observation",
+  "number": "A.2.13",
+  "title": "",
+  "body": " The cross product is anticommutative ; that is, for , . As a consequence, note that   "
+},
+{
+  "id": "thm-cross-product-magnitude",
+  "level": "2",
+  "url": "appendix-vectors.html#thm-cross-product-magnitude",
+  "type": "Theorem",
+  "number": "A.2.14",
+  "title": "",
+  "body": "  Let . Then where is the angle between the two vectors.    Note that is the area of the parallelogram spanned by the two vectors. Without loss of generality, write and . Then , which by definition is the area of the parallelogram.   "
+},
+{
   "id": "appendix-problem-set1",
   "level": "1",
   "url": "appendix-problem-set1.html",
