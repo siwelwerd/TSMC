@@ -1528,7 +1528,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "A.2",
   "title": "Vectors",
-  "body": " Vectors   Dot Products  The dot product is a way to measure angles between vectors. Let and be vectors in .      u=(4,3)  v=(-1,4)   \\vec{u}  \\vec{v}  \\vec{u}-\\vec{v}   \\theta       The angle between the vectors and .   Then by the law of cosines, we have . Noting that , we have . Then     Let with and . Then the dot product of and is .  Note that the dot product of two vectors produces a scalar .     The angle between the vectors and is given by .   An immediate consequence of this is:    Let . Then and are orthogonal if and only if .     and are orthogonal precisely when , which happens if and only if .    Because of its simple algebraic definition, it is straightforward to see that the dot product has a number of useful properties.    Let and . Then                 Cross Products  Given two vectors , we often need to find a third vector that is orthogonal to both and ; equivalently, should be a vector that is orthogonal (or normal) to the plane spanned by and . We will use to represent this operation, and investigate properties we desire it to have in order to define it.     Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Since there is an entire plane's worth of vectors orthogonal to a single vector and no good way to choose among them, we will insist for any vector . Similarly, we will have .   To make a definition of , we will have to make some choices. The usual convention is to have a right-handed coordinate system and set   We would like our operation to distribute, in which case we have Thus we have   Now, let and . Then we would have     Let and . We define the cross product as     It is straightforward to check the following.   Let . Then                 Our definition of the cross product is not the easiest thing to memorize. Here is a presentation that is easier to remember.    Let and . Then        Compute .      Find a vector orthogonal to both and .     The cross product is anticommutative ; that is, for , . As a consequence, note that      Let . Then where is the angle between the two vectors.    Note that is the area of the parallelogram spanned by the two vectors. Without loss of generality, write and . Then , which by definition is the area of the parallelogram.    "
+  "body": " Vectors   Dot Products  The dot product is a way to measure angles between vectors. Let and be vectors in .      u=(4,3)  v=(-1,4)   \\vec{u}  \\vec{v}  \\vec{u}-\\vec{v}   \\theta       The angle between the vectors and .   Then by the law of cosines, we have . Noting that , we have . Then     Let with and . Then the dot product of and is .  Note that the dot product of two vectors produces a scalar .     The angle between the vectors and is given by .   An immediate consequence of this is:    Let . Then and are orthogonal if and only if .     and are orthogonal precisely when , which happens if and only if .    A second immediate and also useful consquence is:    For any , .         Because of its simple algebraic definition, it is straightforward to see that the dot product has a number of useful properties.    Let and . Then                 Cross Products  Given two vectors , we often need to find a third vector that is orthogonal to both and ; equivalently, should be a vector that is orthogonal (or normal) to the plane spanned by and . We will use to represent this operation, and investigate properties we desire it to have in order to define it.     Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Since there is an entire plane's worth of vectors orthogonal to a single vector and no good way to choose among them, we will insist for any vector . Similarly, we will have .   To make a definition of , we will have to make some choices. The usual convention is to have a right-handed coordinate system and set   We would like our operation to distribute, in which case we have Thus we have   Now, let and . Then we would have     Let and . We define the cross product as     It is straightforward to check the following.   Let . Then                 Our definition of the cross product is not the easiest thing to memorize. Here is a presentation that is easier to remember.    Let and . Then        Compute .      Find a vector orthogonal to both and .     The cross product is anticommutative ; that is, for , . As a consequence, note that      Let . Then where is the angle between the two vectors.    Note that is the area of the parallelogram spanned by the two vectors. Without loss of generality, write and . Then , which by definition is the area of the parallelogram.    "
 },
 {
   "id": "appendix-vectors-2-2",
@@ -1576,11 +1576,20 @@ var ptx_lunr_docs = [
   "body": "  Let . Then and are orthogonal if and only if .     and are orthogonal precisely when , which happens if and only if .   "
 },
 {
+  "id": "fact-dot-product-norm",
+  "level": "2",
+  "url": "appendix-vectors.html#fact-dot-product-norm",
+  "type": "Fact",
+  "number": "A.2.5",
+  "title": "",
+  "body": "  For any , .        "
+},
+{
   "id": "fact-dot-product-properties",
   "level": "2",
   "url": "appendix-vectors.html#fact-dot-product-properties",
   "type": "Fact",
-  "number": "A.2.5",
+  "number": "A.2.6",
   "title": "",
   "body": "  Let and . Then              "
 },
@@ -1589,7 +1598,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-3-3",
   "type": "Activity",
-  "number": "A.2.6",
+  "number": "A.2.7",
   "title": "",
   "body": "   Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .      Find a vector orthogonal to both and .    "
 },
@@ -1598,7 +1607,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-3-4",
   "type": "Remark",
-  "number": "A.2.7",
+  "number": "A.2.8",
   "title": "",
   "body": " Since there is an entire plane's worth of vectors orthogonal to a single vector and no good way to choose among them, we will insist for any vector . Similarly, we will have .  "
 },
@@ -1616,7 +1625,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#def-cross-product",
   "type": "Definition",
-  "number": "A.2.8",
+  "number": "A.2.9",
   "title": "",
   "body": "  Let and . We define the cross product as    "
 },
@@ -1625,7 +1634,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-3-10",
   "type": "Observation",
-  "number": "A.2.9",
+  "number": "A.2.10",
   "title": "",
   "body": " Let . Then                "
 },
@@ -1634,7 +1643,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#fact-cross-product-determinant",
   "type": "Fact",
-  "number": "A.2.10",
+  "number": "A.2.11",
   "title": "",
   "body": "  Let and . Then    "
 },
@@ -1643,7 +1652,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-4",
   "type": "Activity",
-  "number": "A.2.11",
+  "number": "A.2.12",
   "title": "",
   "body": "  Compute .   "
 },
@@ -1652,7 +1661,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-5",
   "type": "Activity",
-  "number": "A.2.12",
+  "number": "A.2.13",
   "title": "",
   "body": "  Find a vector orthogonal to both and .   "
 },
@@ -1661,7 +1670,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#appendix-vectors-6",
   "type": "Observation",
-  "number": "A.2.13",
+  "number": "A.2.14",
   "title": "",
   "body": " The cross product is anticommutative ; that is, for , . As a consequence, note that   "
 },
@@ -1670,7 +1679,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "appendix-vectors.html#thm-cross-product-magnitude",
   "type": "Theorem",
-  "number": "A.2.14",
+  "number": "A.2.15",
   "title": "",
   "body": "  Let . Then where is the angle between the two vectors.    Note that is the area of the parallelogram spanned by the two vectors. Without loss of generality, write and . Then , which by definition is the area of the parallelogram.   "
 },
