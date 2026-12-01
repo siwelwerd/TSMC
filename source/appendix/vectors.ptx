@@ -191,7 +191,7 @@
           Let <m>\vec{u}=u_1 \hat{i}+u_2\hat{j}+u_3\hat{k}</m> and
           <m>\vec{v}=v_1\hat{i}+v_2\hat{j}+v_3\hat{k}</m>. We define the
           <term>cross product</term> as
-          <md>\vec{u} \times \vec{v} = (u_2v_3-v_3u_2) \hat{i} - (u_1v_3-u_3v_1) \hat{j}+ (u_1v_2-u_2v_1)\hat{k} </md>
+          <md>\vec{u} \times \vec{v} = (u_2v_3-u_3v_2) \hat{i} - (u_1v_3-u_3v_1) \hat{j}+ (u_1v_2-u_2v_1)\hat{k} </md>
         </p>
       </statement>
     </definition>
