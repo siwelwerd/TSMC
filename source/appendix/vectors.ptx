@@ -65,6 +65,20 @@
       </proof>
     </fact>
 
+    <p>A second immediate and also useful consquence is:</p>
+    <fact xml:id="fact-dot-product-norm">
+      <statement>
+        <p>
+          For any <m>\vec{v} \in \R^n</m>, <md>\vec{v} \cdot \vec{v}=|\vec{v}|^2</md>.
+        </p>
+      </statement>
+      <proof>
+        <p>
+          <md>\vec{v}\cdot\vec{v}=|\vec{v}||\vec{v}|\cos(0) = |\vec{v}|^2</md>
+        </p>
+      </proof>
+    </fact>
+
     <p>Because of its simple algebraic definition, it is straightforward to see
     that the dot product has a number of useful properties.</p>
 
