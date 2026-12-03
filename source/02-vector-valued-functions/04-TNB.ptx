@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-TNB" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>The TNB Frame</title>
+
+  <p>A curve <m>\vec{r}: \R \rightarrow \R^3</m> is often used to represent
+  the path of an object.  In applications, we often want to know things
+  about the objects motion from the perspective of the object, such as:
+  what direction is it traveling? How is it turning? How is it rotating?
+  </p>
+  <p>To answer these kinds of questions we will develop what is called
+  the <term>TNB frame</term>.</p>
+  
+  <definition xml:id="def-T">
+    <statement>
+      <p>
+        The <term>unit tangent vector</term> <m>\vec{T}(t)</m> is given by
+        <md>\vec{T}(t)=\frac{\vec{r}^\prime(t)}{|\vec{r}^\prime(t)|}</md>.
+      </p>
+    </statement>
+  </definition>
+
+  <definition xml:id="def-N">
+    <statement>
+      <p>
+        The <term>unit normal vector</term> <m>\vec{N}(t)</m> is given by
+        <md>\vec{N}(t)=\frac{\vec{T}^\prime(t)}{|\vec{T}^\prime(t)|}</md>.
+      </p>
+    </statement>
+  </definition>
+
+  <p>From the definitions, it is immediate that <m>\vec{T}</m> and <m>\vec{N}</m>
+    are unit vectors, and that <m>\vec{T}</m> is tangent to the curve.
+  </p>
+  <p>
+    To see that <m>\vec{N}</m> is actually <em>normal</em>, note that
+    <m>\vec{T}\cdot\vec{T}=|\vec{T}|^2=1</m>, so differentiating we have
+    <m>2\vec{T}\cdot\vec{T}^\prime=0</m>.  In otherwords, <m>\vec{T}^\prime</m>
+    is orthogonal to <m>\vec{T}</m>, so since <m>\vec{N}</m> and <m>\vec{T}^\prime</m>
+    are parallel, <m>\vec{N}</m> and <m>\vec{T}</m> are orthogonal as well.
+  </p>
+
+  <activity>
+    <statement>
+      <p>
+        For the curve <m>\vec{r}(t)=\langle \cos(t), \sin(t), 0 \rangle</m>,
+        compute the unit tangent and unit normal vectors.
+      </p>
+    </statement>
+  </activity>
+
+  <activity>
+    <statement>
+      <p>
+        For the curve <m>\vec{r}(t)=\langle e^t\cos(t), \sqrt{2}e^t, e^t\sin(t) \rangle</m>,
+        compute the unit tangent and unit normal vectors.
+      </p>
+    </statement>
+  </activity>
+
+  <p>To describe any point in <m>\R^3</m>, we need 3 directions (like <m>\hat{i}</m>, 
+  <m>\hat{j}</m>, and <m>\hat{k}</m>).  So in addition to <m>\vec{T}</m> and <m>\vec{N}</m>,
+  we need a third vector.
+  </p>
+
+  <definition xml:id="def-B">
+    <statement>
+      <p>
+        The <term>unit binormal vector</term> <m>\vec{B}(t)</m> is given by
+        <md>\vec{B}(t)=\vec{T}(t) \times \vec{N}(t)</md>.
+      </p>
+    </statement>
+  </definition>
+
+  <theorem xml:id="thm-TNB-orthonormal">
+    <statement>
+      <p>
+        The vectors <m>\vec{T}</m>, <m>\vec{N}</m>, and <m>\vec{B}</m> form
+        an <term>orthonormal frame</term>; that is, they are each orthogonal
+        to each other and are each unit vectors.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        We previously saw that <m>\vec{T}</m> and <m>\vec{N}</m> are unit vectors
+        which are orthogonal to each other.
+        Then by <xref ref="thm-cross-product-magnitude"/>, <m>\vec{B}</m> is also
+        a unit vector, and since it is a cross product of <m>\vec{T}</m> and <m>\vec{N}</m>
+        it is orthogonal to both of those vectors by construction.
+      </p>
+    </proof>
+  </theorem>
+  
+  <activity>
+    <statement>
+      <p>
+        For the curve <m>\vec{r}(t)=\langle \cos(t), \sin(t), 0 \rangle</m>,
+        compute the unit binormal vector.
+      </p>
+    </statement>
+  </activity>
+
+  <activity>
+    <statement>
+      <p>
+        For the curve <m>\vec{r}(t)=\langle e^t\cos(t), \sqrt{2}e^t, e^t\sin(t) \rangle</m>,
+        compute the unit binormal vector.
+      </p>
+    </statement>
+  </activity>
+
+  <definition xml:id="def-TNB">
+    <statement>
+      <p>
+        The vectors <m>\vec{T}</m>, <m>\vec{N}</m>, and <m>\vec{B}</m> are called
+        the <term>TNB frame</term> or the <term>Frenet frame</term>.
+      </p>
+    </statement>
+  </definition>
+
+  <p>Suppose now that our curve <m>\vec{r}(s): \R \rightarrow \R^3</m> is parameterized
+  by arclength (so that it moves with unit speed).  Then <m>|\frac{d\vec{r}}{ds}|=1</m>,
+  so we have <md>\vec{T}(s)=\frac{dr}{ds}</md>.</p>
+  <theorem>
+    <statement>
+      <p>
+        Let <m>\vec{r}(s): \R \rightarrow \R^3</m> be a curve parameterized by arclength.
+        The <term>Frenet-Serret formulas</term> describe the derivatives of <m>\vec{T}</m>, 
+        <m>\vec{N}</m>, and <m>\vec{B}</m> in the TNB frame.  There exist constants <m>\kappa</m>
+        and <m>\tau</m> such that
+        <md>
+          <mrow>\frac{d\vec{T}}{ds} \amp = \kappa \vec{N}</mrow>
+          <mrow>\frac{d\vec{N}}{ds} \amp = -\kappa \vec{T}+\tau \vec{B}</mrow>
+          <mrow>\frac{d\vec{T}}{ds} \amp = -\tau \vec{N}</mrow>
+        </md>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Set <m>\kappa = |\frac{d\vec{T}}{ds}|</m>.  Then by definition of <m>\vec{N}</m>, we
+        have <m>\vec{N}=\dfrac{\frac{d\vec{T}}{ds}}{|\frac{d\vec{T}}{ds}|}=\dfrac{\frac{d\vec{T}}{ds}}{\kappa}</m>,
+        so we see <md>\frac{d\vec{T}}{ds} = \kappa \vec{N}</md>.
+      </p>
+      <p>
+        Now we consider <m>\vec{B}</m>, which is a unit vector orthogonal to both <m>\vec{T}</m> and <m>\vec{N}</m>.
+        As a unit vector, we have <m>\vec{B}\cdot\vec{B}=1</m>.  Differentiating yields <m>2\vec{B} \cdot \frac{d\vec{B}}{ds}=0</m>,
+        so we see that <m>\frac{d\vec{B}}{ds} \cdot \vec{B}=0</m>.  Next, since 
+        <m>\vec{B}</m> and <m>\vec{T}</m> are orthogonal, we have <m>\vec{B} \cdot \vec{T}=0</m>. Differentiating
+        this yields 
+        <md>
+          <mrow>\frac{d\vec{B}}{ds} \cdot \vec{T}+\vec{B}\cdot \frac{d\vec{T}}{ds} \amp = 0 </mrow>
+          <mrow>\frac{d\vec{B}}{ds} \cdot \vec{T}+\vec{B}\cdot (\kappa \vec{N}) \amp = 0 </mrow>
+          <mrow>\frac{d\vec{B}}{ds} \cdot \vec{T} \amp = 0 </mrow>
+        </md>.
+        Thus we see that <m>\frac{d\vec{B}}{ds}</m> is orthogonal to both <m>\vec{B}</m> and <m>\vec{T}</m>,
+        so it must be parallel to <m>\vec{N}</m>.  So we define <m>\tau = -\frac{d\vec{B}}{ds}\cdot \vec{N}</m>,
+        and we thus have
+        <md>\frac{d\vec{B}}{ds} = -\tau \vec{N}</md>.
+      </p>
+      <p>
+        Finally we consider <m>\vec{N}</m>, which is a unit vector orthogonal to both <m>\vec{T}</m> and <m>\vec{B}</m>.
+        As a unit vector, we have <m>\vec{N}\cdot\vec{N}=1</m>.  Differentiating yields <m>2\vec{N} \cdot \frac{d\vec{N}}{ds}=0</m>,
+        so we see that <m>\frac{d\vec{N}}{ds} \cdot \vec{N}=0</m>.  Next, since 
+        <m>\vec{N}</m> and <m>\vec{T}</m> are orthogonal, we have <m>\vec{N} \cdot \vec{T}=0</m>. Differentiating
+        this yields 
+        <md>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{T}+\vec{N}\cdot \frac{d\vec{T}}{ds} \amp = 0 </mrow>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{T}+\vec{N}\cdot (\kappa \vec{N}) \amp = 0 </mrow>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{T} \amp = -\kappa </mrow>
+        </md>.
+        Now, since 
+        <m>\vec{N}</m> and <m>\vec{B}</m> are orthogonal, we have <m>\vec{N} \cdot \vec{B}=0</m>. Differentiating
+        this yields 
+        <md>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{B}+\vec{N}\cdot \frac{d\vec{B}}{ds} \amp = 0 </mrow>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{B}+\vec{N}\cdot (-\tau \vec{N}) \amp = 0 </mrow>
+          <mrow>\frac{d\vec{N}}{ds} \cdot \vec{B} \amp = \tau </mrow>
+        </md>.
+        Therefore we see 
+          <md>\frac{d\vec{N}}{ds}  = -\kappa \vec{T}+\tau \vec{B}</md>
+      </p>
+    </proof>
+  </theorem>
+
+  <remark>
+    <p><m>\kappa</m> is called the <term>curvature</term> and <m>\tau</m> is 
+    called the <term>torsion</term>. We will study these more in the next section.
+    </p>
+  </remark>
+  
+  
+</section>

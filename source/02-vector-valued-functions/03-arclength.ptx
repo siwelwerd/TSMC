@@ -174,17 +174,23 @@
       <p>
         Let <m>\vec{r}(t): \R \rightarrow \R^n</m> be a differentiable vector-valued function.
         Set 
-        <md>s(t) = \int _0 ^t |\vec{r}^\prime(u)|\ du</md>.
-        Then <m>s(t)</m> is an increasing function, and hence invertible, 
-        and <m>\vec{r}(s^{-1}(t))</m> is parameterized by arc length.
+        <md>\sigma(t) = \int _0 ^t |\vec{r}^\prime(u)|\ du</md>.
+        Then <m>\sigma(t)</m> is an increasing function, and hence invertible;
+        and setting <m>\vec{r}_1(s)=\vec{r}(\sigma^{-1}(s))</m>, the curve
+        <m>\vec{r}_1(s)</m> is parameterized by arc length.
       </p>
     </statement>
     <proof>
       <p>
-        Note that <m>s^\prime(t)=|\vec{r}^\prime(t)|</m> by the Fundamental Theorem of Calculus.
-        Let <m>\vec{r}_1(t)=\vec{r}(s^{-1}(t))</m>, and compute
-        <md>|\vec{r}_1^\prime(t)| = |\vec{r}^\prime(s^{-1}(t)) | \cdot \frac{1}{s^\prime(s^{-1}(t))} = 1</md>.
-        Then <m>\int _0 ^t |\vec{r}_1 ^\prime(u)|\ du = t</m>.
+        Let <m>s=\sigma(t)</m>, so <m>t=\sigma^{-1}(s)</m>.
+        Note that <m>\frac{ds}{dt}=\frac{d\sigma}{dt}=\left|\frac{d\vec{r}}{dt}\right|</m> by the Fundamental Theorem of Calculus.
+        Then <m>\vec{r}(t)=\vec{r}(\sigma ^{-1}(s))=\vec{r}_1(s)=\vec{r}_1(\sigma(t))</m>,
+        so differentiating gives
+        <md>\left| \frac{d\vec{r}}{dt}\right| = \left|\frac{d \vec{r}_1}{ds}\right| \frac{ds}{dt}</md>.
+        Thus we must have <md>\left|\frac{d \vec{r}_1}{ds}\right|=1</md>,
+        and so 
+        <md>\int _0 ^t \left|\frac{d\vec{r}_1}{ds}\right|\ ds = t</md>.
+        Thus <m>\vec{r}_1(s)</m> is parameterized according to arc length.
       </p>
     </proof>
   </theorem>

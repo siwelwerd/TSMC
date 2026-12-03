@@ -216,7 +216,7 @@
       <ul>
         <li>
           <p>
-            <m>\vec{u} \cdot (\vec{u} \times \vec{v}) = 0</m>
+            <m>\vec{u} \cdot (\vec{u} \times \vec{v}) = \vec{0}</m>
           </p>
         </li>
       </ul>
