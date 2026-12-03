@@ -30,6 +30,13 @@
           </li>
       </statement>
     </exercise>
+
+    <exercise>
+      <statement>
+        <p>Compute the TNB frame for the curve <m>\vec{r}(t)= \left\langle 3(t+\sin t\cos t),\,3\sin^2 t,\,8\sin t\right\rangle </m>.
+        </p>
+      </statement>
+    </exercise>
     
 
     
