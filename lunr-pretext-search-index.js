@@ -1423,6 +1423,123 @@ var ptx_lunr_docs = [
   "body": " It is usually difficult (or impossible) to explicitly write down a parameterization by arc length, but it is a useful theoretical tool.  "
 },
 {
+  "id": "sec-TNB",
+  "level": "1",
+  "url": "sec-TNB.html",
+  "type": "Section",
+  "number": "2.4",
+  "title": "The TNB Frame",
+  "body": " The TNB Frame  A curve is often used to represent the path of an object. In applications, we often want to know things about the objects motion from the perspective of the object, such as: what direction is it traveling? How is it turning? How is it rotating?  To answer these kinds of questions we will develop what is called the TNB frame .    The unit tangent vector  is given by .      The unit normal vector  is given by .    From the definitions, it is immediate that and are unit vectors, and that is tangent to the curve.  To see that is actually normal , note that , so differentiating we have . In otherwords, is orthogonal to , so since and are parallel, and are orthogonal as well.    For the curve , compute the unit tangent and unit normal vectors.      For the curve , compute the unit tangent and unit normal vectors.    To describe any point in , we need 3 directions (like , , and ). So in addition to and , we need a third vector.    The unit binormal vector  is given by .      The vectors , , and form an orthonormal frame ; that is, they are each orthogonal to each other and are each unit vectors.    We previously saw that and are unit vectors which are orthogonal to each other. Then by , is also a unit vector, and since it is a cross product of and it is orthogonal to both of those vectors by construction.      For the curve , compute the unit binormal vector.      For the curve , compute the unit binormal vector.      The vectors , , and are called the TNB frame or the Frenet frame .    Suppose now that our curve is parameterized by arclength (so that it moves with unit speed). Then , so we have .    Let be a curve parameterized by arclength. The Frenet-Serret formulas describe the derivatives of , , and in the TNB frame. There exist constants and such that .    Set . Then by definition of , we have , so we see .  Now we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Thus we see that is orthogonal to both and , so it must be parallel to . So we define , and we thus have .  Finally we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Now, since and are orthogonal, we have . Differentiating this yields . Therefore we see      is called the curvature and is called the torsion . We will study these more in the next section.   "
+},
+{
+  "id": "sec-TNB-3",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "TNB frame "
+},
+{
+  "id": "def-T",
+  "level": "2",
+  "url": "sec-TNB.html#def-T",
+  "type": "Definition",
+  "number": "2.4.1",
+  "title": "",
+  "body": "  The unit tangent vector  is given by .   "
+},
+{
+  "id": "def-N",
+  "level": "2",
+  "url": "sec-TNB.html#def-N",
+  "type": "Definition",
+  "number": "2.4.2",
+  "title": "",
+  "body": "  The unit normal vector  is given by .   "
+},
+{
+  "id": "sec-TNB-8",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-8",
+  "type": "Activity",
+  "number": "2.4.3",
+  "title": "",
+  "body": "  For the curve , compute the unit tangent and unit normal vectors.   "
+},
+{
+  "id": "sec-TNB-9",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-9",
+  "type": "Activity",
+  "number": "2.4.4",
+  "title": "",
+  "body": "  For the curve , compute the unit tangent and unit normal vectors.   "
+},
+{
+  "id": "def-B",
+  "level": "2",
+  "url": "sec-TNB.html#def-B",
+  "type": "Definition",
+  "number": "2.4.5",
+  "title": "",
+  "body": "  The unit binormal vector  is given by .   "
+},
+{
+  "id": "thm-TNB-orthonormal",
+  "level": "2",
+  "url": "sec-TNB.html#thm-TNB-orthonormal",
+  "type": "Theorem",
+  "number": "2.4.6",
+  "title": "",
+  "body": "  The vectors , , and form an orthonormal frame ; that is, they are each orthogonal to each other and are each unit vectors.    We previously saw that and are unit vectors which are orthogonal to each other. Then by , is also a unit vector, and since it is a cross product of and it is orthogonal to both of those vectors by construction.   "
+},
+{
+  "id": "sec-TNB-13",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-13",
+  "type": "Activity",
+  "number": "2.4.7",
+  "title": "",
+  "body": "  For the curve , compute the unit binormal vector.   "
+},
+{
+  "id": "sec-TNB-14",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-14",
+  "type": "Activity",
+  "number": "2.4.8",
+  "title": "",
+  "body": "  For the curve , compute the unit binormal vector.   "
+},
+{
+  "id": "def-TNB",
+  "level": "2",
+  "url": "sec-TNB.html#def-TNB",
+  "type": "Definition",
+  "number": "2.4.9",
+  "title": "",
+  "body": "  The vectors , , and are called the TNB frame or the Frenet frame .   "
+},
+{
+  "id": "sec-TNB-17",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-17",
+  "type": "Theorem",
+  "number": "2.4.10",
+  "title": "",
+  "body": "  Let be a curve parameterized by arclength. The Frenet-Serret formulas describe the derivatives of , , and in the TNB frame. There exist constants and such that .    Set . Then by definition of , we have , so we see .  Now we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Thus we see that is orthogonal to both and , so it must be parallel to . So we define , and we thus have .  Finally we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Now, since and are orthogonal, we have . Differentiating this yields . Therefore we see    "
+},
+{
+  "id": "sec-TNB-18",
+  "level": "2",
+  "url": "sec-TNB.html#sec-TNB-18",
+  "type": "Remark",
+  "number": "2.4.11",
+  "title": "",
+  "body": " is called the curvature and is called the torsion . We will study these more in the next section.  "
+},
+{
   "id": "appendix-set-builder",
   "level": "1",
   "url": "appendix-set-builder.html",
