@@ -131,6 +131,7 @@
     <solution>
       <p>Compute <m>\vec{r}^\prime(t)=\langle -R\sin(t),R\cos(t)\rangle</m>, so <m>|\vec{r}^\prime(t)|=R</m>.
       Then <md>L=\int _0 ^{2\pi} |\vec{r}^\prime(t)|\ dt = \int _0 ^{2\pi} R\ dt = 2\pi R</md>.
+      </p>
     </solution>
   </activity>
   
@@ -164,7 +165,7 @@
     </statement>
     <solution>
       <p>
-        Compute <m>\vec{r}^\prime(t)=3a\sin(t)\cos(t)\langle \cos(t), \sin(t)</rangle></m>,
+        Compute <m>\vec{r}^\prime(t)=3a\sin(t)\cos(t)\langle \cos(t), \sin(t)\rangle</m>,
         so <m>|\vec{r}^\prime(t)|=|3a\sin(t)\cos(t)|</m>.  Then
         <md>L=4\int _0 ^{\frac{\pi}{2}} 3a\sin(t)\cos(t)\ dt = 6a \sin^2(t)|_{0} ^{\frac{\pi}{2}} = 6a</md>.
       </p>
