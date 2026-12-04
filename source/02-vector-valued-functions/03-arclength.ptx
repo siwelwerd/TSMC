@@ -128,6 +128,10 @@
         on the interval <m>[0,2\pi]</m>.
       </p>
     </statement>
+    <solution>
+      <p>Compute <m>\vec{r}^\prime(t)=\langle -R\sin(t),R\cos(t)\rangle</m>, so <m>|\vec{r}^\prime(t)|=R</m>.
+      Then <md>L=\int _0 ^{2\pi} |\vec{r}^\prime(t)|\ dt = \int _0 ^{2\pi} R\ dt = 2\pi R</md>.
+    </solution>
   </activity>
   
   <activity>
@@ -137,6 +141,11 @@
         on the interval <m>[t_0,t_1]</m>.
       </p>
     </statement>
+    <solution>
+      <p>Observe <m>\vec{r}^\prime(t)=\vec{v}</m>, so
+      <md>L=\int_{t_0} ^{t_1} |\vec{r}^\prime(t)|\ dt = \int _{t_0} ^{t_1} |\vec{v}|\ dt = (t_1-t_0)|\vec{v}|</md>.
+      </p>
+    </solution>
   </activity>
   
   <activity>
@@ -153,6 +162,13 @@
       </image>
       <p>Find the length of the astroid curve in terms of <m>a</m>.</p>
     </statement>
+    <solution>
+      <p>
+        Compute <m>\vec{r}^\prime(t)=3a\sin(t)\cos(t)\langle \cos(t), \sin(t)</rangle></m>,
+        so <m>|\vec{r}^\prime(t)|=|3a\sin(t)\cos(t)|</m>.  Then
+        <md>L=4\int _0 ^{\frac{\pi}{2}} 3a\sin(t)\cos(t)\ dt = 6a \sin^2(t)|_{0} ^{\frac{\pi}{2}} = 6a</md>.
+      </p>
+    </solution>
   </activity>
 
   <activity>
@@ -162,6 +178,14 @@
         on the interval <m>[0,t_0]</m>
       </p>
     </statement>
+    <solution>
+      <p>
+        Compute <m>\vec{r}^\prime(t)=\langle -\frac{1}{\sqrt{2}}\sin(t), \frac{1}{\sqrt{2}}\cos(t), \frac{1}{\sqrt{2}}\rangle</m>,
+        so <m>|\vec{r}^\prime(t)|=1</m>.
+        Then
+        <md>L=\int _0 ^{t_0} |\vec{r}^\prime(t)|\ dt = \int _0 ^{t_0} 1\ dt = t_0</md>.
+      </p>
+    </solution>
   </activity>
 
   <p>This last example has the special property that it is <term>parameterized by arc length</term>;
@@ -201,6 +225,12 @@
         Find the arc length parameterization of the curve <m>\vec{r}(t)=\langle 3 \cos(t), 3\sin(t)\rangle</m>
       </p>
     </statement>
+    <solution>
+      <p>
+        Compute <m>s=\sigma(t)=3t</m>, so <m>t=\frac{s}{3}</m>. Then <m>\vec{r}_1(s)=\langle 3\cos(\frac{s}{3}), 3\sin(\frac{s}{3})/rangle</m>
+        is the arc length parameterization.
+      </p>
+    </solution>
   </activity>
 
   <remark>
