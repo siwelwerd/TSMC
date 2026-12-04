@@ -131,7 +131,7 @@
         <md>
           <mrow>\frac{d\vec{T}}{ds} \amp = \kappa \vec{N}</mrow>
           <mrow>\frac{d\vec{N}}{ds} \amp = -\kappa \vec{T}+\tau \vec{B}</mrow>
-          <mrow>\frac{d\vec{T}}{ds} \amp = -\tau \vec{N}</mrow>
+          <mrow>\frac{d\vec{B}}{ds} \amp = -\tau \vec{N}</mrow>
         </md>.
       </p>
     </statement>
