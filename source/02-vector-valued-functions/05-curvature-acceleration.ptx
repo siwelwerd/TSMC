@@ -82,8 +82,8 @@
       <p>
         For the second formula, we compute
         <md>
-          <mrow>\vec{r}^\prime(t) \times \vec{r}^{\prime \prime}(t) \amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+v(t)|\vec{T}^\prime(t)| \vec{N})</mrow>
-          <mrow> \amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+\kappa (v(t))^2 \vec{N})</mrow>
+          <mrow>\vec{r}^\prime(t) \times \vec{r}^{\prime \prime}(t) \amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+v(t)|\vec{T}^\prime(t)| \vec{N}\right)</mrow>
+          <mrow> \amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+\kappa (v(t))^2 \vec{N}\right)</mrow>
           <mrow> \amp = \kappa (v(t))^3 \vec{B}</mrow>
         </md>
         Taking the magnitude and rearranging yields
