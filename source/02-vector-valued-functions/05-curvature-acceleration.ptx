@@ -8,7 +8,7 @@
   </p>
   <p>As we do in studying circular motion in physics, we will write
     <m>v(t)=|\vec{r}^\prime(t)|</m> for the speed.  Then, recalling
-    <xref ref="def-T"/>, <m>\vec{T}(t)=\dfrac{\vec{r}^\prime(t)}{|\vec{r}^\prime(t)}</m>,
+    <xref ref="def-T"/>, <m>\vec{T}(t)=\dfrac{\vec{r}^\prime(t)}{|\vec{r}^\prime(t)|}</m>,
     which we can rearrange to write
     <md>\vec{r}^\prime(t)=v(t)\vec{T}(t)</md>.
     Computing the derivative, we have
@@ -37,9 +37,8 @@
       <p>
         Let <m>\vec{r}:\R \rightarrow \R^3</m> be a curve.
         The <term>curvature</term> of <m>\vec{r}</m>, denoted <m>\kappa</m>, 
-        is its acceleration due to its shape; that is, the 
-        normal component of acceleration of the
-        arc length parameterization of the curve.
+        is the magnitude of its acceleration due to its shape; that is, the 
+        acceleration of the arc length parameterization of the curve.
       </p>
     </statement>
   </definition>
@@ -50,10 +49,12 @@
     </statement>
     <proof>
       <p>
-        Note that the arclength parameterization is precisesly that with
-        constant unit speed <m>v(s)=1</m>.  Then the normal component
-        of acceleration in the arc length parameterization is
-        <md>a_N(s)=v(s)|\vec{T}^\prime(s)| = |\vec{T}^\prime(s)|</md>
+        Note that the arc length parameterization is precisely that with
+        constant unit speed <m>v(s)=1</m>. Thus <m>v^\prime(s)=0</m>, 
+        so there is no tangential component of acceleration.
+        Therefore the magnitude of acceleration is simply 
+        <m>a_n(s)</m>, which we compute as
+        <md>a_N(s)=v(s)|\vec{T}^\prime(s)| = |\vec{T}^\prime(s)|</md>.
       </p>
     </proof>
   </observation>
@@ -70,7 +71,7 @@
         Then the curvature can be written as
         <md>\kappa (t) = \dfrac{|\vec{T}^\prime(t)|}{|\vec{r}^\prime(t)|}</md>
         and also
-        <md>\kappa(t) = \dfrac{|\vec{r}^\prime(t)\times\vec{r}^{\prime prime}(t)}{|\vec{r}^\prime(t)|}</md>.
+        <md>\kappa(t) = \dfrac{|\vec{r}^\prime(t)\times\vec{r}^{\prime \prime}(t)|}{|\vec{r}^\prime(t)|}</md>.
       </p>
     </statement>
     <proof>
@@ -90,6 +91,20 @@
       </p>
     </proof>
   </theorem>
+
+  <corollary>
+    <statement>
+      <p>
+        We can write the normal component of acceleration as
+        <md>a_N = \kappa v^2</md>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        <md>a_N = v|\vec{T}^\prime(t)|=v(\kappa v)=\kappa v^2</md>
+      </p>
+    </proof>
+  </corollary>
   
 
 
