@@ -1540,6 +1540,51 @@ var ptx_lunr_docs = [
   "body": " is called the curvature and is called the torsion . We will study these more in the next section.  "
 },
 {
+  "id": "sec-curvature",
+  "level": "1",
+  "url": "sec-curvature.html",
+  "type": "Section",
+  "number": "2.5",
+  "title": "Curvature and Acceleration",
+  "body": " Curvature and Acceleration  Given a curve , it is often helpful to consider its acceleration within the TNB frame.  As we do in studying circular motion in physics, we will write for the speed. Then, recalling , , which we can rearrange to write . Computing the derivative, we have So we have shown the following.    Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .      Let be a curve. The curvature of , denoted , is its acceleration due to its shape; that is, the normal component of acceleration of the arc length parameterization of the curve.         Note that the arclength parameterization is precisesly that with constant unit speed . Then the normal component of acceleration in the arc length parameterization is     While the curvature has a nice form in terms of the arc length parameterization, recall that it is often difficult or impossible to reparameterize in terms of arc length.    Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .    "
+},
+{
+  "id": "sec-curvature-4",
+  "level": "2",
+  "url": "sec-curvature.html#sec-curvature-4",
+  "type": "Theorem",
+  "number": "2.5.1",
+  "title": "",
+  "body": "  Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .   "
+},
+{
+  "id": "def-curvature",
+  "level": "2",
+  "url": "sec-curvature.html#def-curvature",
+  "type": "Definition",
+  "number": "2.5.2",
+  "title": "",
+  "body": "  Let be a curve. The curvature of , denoted , is its acceleration due to its shape; that is, the normal component of acceleration of the arc length parameterization of the curve.   "
+},
+{
+  "id": "sec-curvature-6",
+  "level": "2",
+  "url": "sec-curvature.html#sec-curvature-6",
+  "type": "Observation",
+  "number": "2.5.3",
+  "title": "",
+  "body": "     Note that the arclength parameterization is precisesly that with constant unit speed . Then the normal component of acceleration in the arc length parameterization is    "
+},
+{
+  "id": "sec-curvature-8",
+  "level": "2",
+  "url": "sec-curvature.html#sec-curvature-8",
+  "type": "Theorem",
+  "number": "2.5.4",
+  "title": "",
+  "body": "  Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .   "
+},
+{
   "id": "appendix-set-builder",
   "level": "1",
   "url": "appendix-set-builder.html",
