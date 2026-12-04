@@ -1312,7 +1312,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.3",
   "title": "Arclength",
-  "body": " Arclength  Suppose we are given a curve on the time interval . How can we figure out how long this curve is?    Consider the line .     How long is the line segment between and ?           How long is the line segment between and ?           Can you express this length in terms of and ?            Now consider the curve .     a = 0.5  b = 1  r(t)=(t^3-2*t,2*t^2)     \\vec{r}(${a})  \\vec{r}(${b})         Estimate the length of the curve between and .           How might we make this estimate more accurate?     Now, lets consider a curve , and add up approximate arclengths      alignments = [\"northwest\",\"northwest\",\"northwest\",\"northwest\",\"north\",\"northeast\",\"northeast\",\"east\",\"southeast\"]  t = [0,0.5,1,1.5,2,2.5,3,3.5,4]  r(t)=(-(t^2\/15+2)*cos(t),(1.5-t\/12)*sin(t))     \\vec{r}(t_${i})    \\vec{r}(t_${8})       A curve subdivided into 8 time intervals, with vectors approximating the arclength.    So our arclength is approximated by , which we might write more generally as .  Observing that this is almost a difference quotient, we may rewrite and then apply the mean value theorem: . Then, taking a limit as the size of the time intervals goes to zero, we have .    Let be a differentiable vector-valued function. Then the arclength of on the interval is . In other words, the distance traveled is the integral of speed over time.      For a fixed positive number , find the length of the curve on the interval .      For a fixed vectors and , find the length of the line on the interval .      The astroid curve, for a fixed value , is parameterized by on the interval (pictured below for ).     a = 2  r(t)=(a*(cos(t))^3,a*(sin(t))^3)         Find the length of the astroid curve in terms of .      Find the arclength of . on the interval     This last example has the special property that it is parameterized by arc length ; that is, an object on that path moves with unit speed, and thus its arc length is simply the time traveled.    Let be a differentiable vector-valued function. Set . Then is an increasing function, and hence invertible; and setting , the curve is parameterized by arc length.    Let , so . Note that by the Fundamental Theorem of Calculus. Then , so differentiating gives . Thus we must have , and so . Thus is parameterized according to arc length.      Find the arc length parameterization of the curve      It is usually difficult (or impossible) to explicitly write down a parameterization by arc length, but it is a useful theoretical tool.   "
+  "body": " Arclength  Suppose we are given a curve on the time interval . How can we figure out how long this curve is?    Consider the line .     How long is the line segment between and ?           How long is the line segment between and ?           Can you express this length in terms of and ?            Now consider the curve .     a = 0.5  b = 1  r(t)=(t^3-2*t,2*t^2)     \\vec{r}(${a})  \\vec{r}(${b})         Estimate the length of the curve between and .           How might we make this estimate more accurate?     Now, lets consider a curve , and add up approximate arclengths      alignments = [\"northwest\",\"northwest\",\"northwest\",\"northwest\",\"north\",\"northeast\",\"northeast\",\"east\",\"southeast\"]  t = [0,0.5,1,1.5,2,2.5,3,3.5,4]  r(t)=(-(t^2\/15+2)*cos(t),(1.5-t\/12)*sin(t))     \\vec{r}(t_${i})    \\vec{r}(t_${8})       A curve subdivided into 8 time intervals, with vectors approximating the arclength.    So our arclength is approximated by , which we might write more generally as .  Observing that this is almost a difference quotient, we may rewrite and then apply the mean value theorem: . Then, taking a limit as the size of the time intervals goes to zero, we have .    Let be a differentiable vector-valued function. Then the arclength of on the interval is . In other words, the distance traveled is the integral of speed over time.      For a fixed positive number , find the length of the curve on the interval .    Compute , so . Then .      For a fixed vectors and , find the length of the line on the interval .    Observe , so .      The astroid curve, for a fixed value , is parameterized by on the interval (pictured below for ).     a = 2  r(t)=(a*(cos(t))^3,a*(sin(t))^3)         Find the length of the astroid curve in terms of .    Compute , so . Then .      Find the arclength of . on the interval     Compute , so . Then .    This last example has the special property that it is parameterized by arc length ; that is, an object on that path moves with unit speed, and thus its arc length is simply the time traveled.    Let be a differentiable vector-valued function. Set . Then is an increasing function, and hence invertible; and setting , the curve is parameterized by arc length.    Let , so . Note that by the Fundamental Theorem of Calculus. Then , so differentiating gives . Thus we must have , and so . Thus is parameterized according to arc length.      Find the arc length parameterization of the curve     Compute , so . Then is the arc length parameterization.     It is usually difficult (or impossible) to explicitly write down a parameterization by arc length, but it is a useful theoretical tool.   "
 },
 {
   "id": "sec-arclength-3",
@@ -1357,7 +1357,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.3.5",
   "title": "",
-  "body": "  For a fixed positive number , find the length of the curve on the interval .   "
+  "body": "  For a fixed positive number , find the length of the curve on the interval .    Compute , so . Then .   "
 },
 {
   "id": "sec-arclength-11",
@@ -1366,7 +1366,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.3.6",
   "title": "",
-  "body": "  For a fixed vectors and , find the length of the line on the interval .   "
+  "body": "  For a fixed vectors and , find the length of the line on the interval .    Observe , so .   "
 },
 {
   "id": "sec-arclength-12",
@@ -1375,7 +1375,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.3.7",
   "title": "",
-  "body": "  The astroid curve, for a fixed value , is parameterized by on the interval (pictured below for ).     a = 2  r(t)=(a*(cos(t))^3,a*(sin(t))^3)         Find the length of the astroid curve in terms of .   "
+  "body": "  The astroid curve, for a fixed value , is parameterized by on the interval (pictured below for ).     a = 2  r(t)=(a*(cos(t))^3,a*(sin(t))^3)         Find the length of the astroid curve in terms of .    Compute , so . Then .   "
 },
 {
   "id": "sec-arclength-13",
@@ -1384,7 +1384,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.3.8",
   "title": "",
-  "body": "  Find the arclength of . on the interval    "
+  "body": "  Find the arclength of . on the interval     Compute , so . Then .   "
 },
 {
   "id": "sec-arclength-14",
@@ -1411,7 +1411,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.3.10",
   "title": "",
-  "body": "  Find the arc length parameterization of the curve    "
+  "body": "  Find the arc length parameterization of the curve     Compute , so . Then is the arc length parameterization.   "
 },
 {
   "id": "sec-arclength-17",
