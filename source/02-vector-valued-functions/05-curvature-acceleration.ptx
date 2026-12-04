@@ -105,6 +105,37 @@
       </p>
     </proof>
   </corollary>
+
+  <activity>
+    <statement>
+      <p>
+        Compute the curvature <m>\kappa</m> for the circle <m>\vec{r}(t)=\langle R \cos(t), R\sin(t), 0 \rangle </m>
+        for a fixed positive number <m>R</m>.
+      </p>
+    </statement>
+  </activity>
+
+  <p>
+    As a consequence, we see that for constant speed circular motion,
+    the acceleration is <m>a_N = \frac{v^2}{R}</m>.
+  </p>
+  
+  <remark>
+    <statement>
+      <p>Since a circle of radius <m>R</m> has constant curvature <m>\kappa = \frac{1}{R}</m>,
+      we can think of the curvature of an arbitrary curve as telling us
+      the radius of the circle that best approximates the shape of that curve.
+      </p>
+    </statement>
+  </remark>
+
+  <activity>
+    <statement>
+      <p>
+        Compute the curvature of the helix <m>\vec{r}(t)=\langle \cos(t), \sin(t), t \rangle</m>.
+      </p>
+    </statement>
+  </activity>
   
 
 
