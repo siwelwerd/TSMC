@@ -2105,6 +2105,51 @@ var ptx_lunr_docs = [
   "number": "B.3.6",
   "title": "",
   "body": "  Find a power series expression for .   "
+},
+{
+  "id": "appendix-problem-setr",
+  "level": "1",
+  "url": "appendix-problem-setr.html",
+  "type": "Section",
+  "number": "B.4",
+  "title": "Problem Set 4",
+  "body": " Problem Set 4     Find the length of the helix on the interval .      Compute each of the following.     .     .     .        Compute the TNB frame for the curve .      Consider the curv e .     Compute the curvature .      At what point does the curve have maximum curvature?      "
+},
+{
+  "id": "appendix-problem-setr-2-1",
+  "level": "2",
+  "url": "appendix-problem-setr.html#appendix-problem-setr-2-1",
+  "type": "Exercise",
+  "number": "B.4.1",
+  "title": "",
+  "body": "  Find the length of the helix on the interval .   "
+},
+{
+  "id": "appendix-problem-setr-2-2",
+  "level": "2",
+  "url": "appendix-problem-setr.html#appendix-problem-setr-2-2",
+  "type": "Exercise",
+  "number": "B.4.2",
+  "title": "",
+  "body": "  Compute each of the following.     .     .     .     "
+},
+{
+  "id": "appendix-problem-setr-2-3",
+  "level": "2",
+  "url": "appendix-problem-setr.html#appendix-problem-setr-2-3",
+  "type": "Exercise",
+  "number": "B.4.3",
+  "title": "",
+  "body": "  Compute the TNB frame for the curve .   "
+},
+{
+  "id": "appendix-problem-setr-2-4",
+  "level": "2",
+  "url": "appendix-problem-setr.html#appendix-problem-setr-2-4",
+  "type": "Exercise",
+  "number": "B.4.4",
+  "title": "",
+  "body": "  Consider the curv e .     Compute the curvature .      At what point does the curve have maximum curvature?    "
 }
 ]
 
