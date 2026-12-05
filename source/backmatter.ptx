@@ -12,6 +12,7 @@
     <xi:include href="problem-sets/problem-set1.ptx"/>
     <xi:include href="problem-sets/problem-set2.ptx"/>
     <xi:include href="problem-sets/problem-set3.ptx"/>
+    <xi:include href="problem-sets/problem-set4.ptx"/>
   </appendix>
 
 </backmatter>

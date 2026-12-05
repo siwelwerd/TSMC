@@ -64,7 +64,7 @@
   of arc length. 
   </p>
 
-  <theorem>
+  <theorem xml:id="thm-curvature">
     <statement>
       <p>
         Let <m>\vec{r}:\R \rightarrow \R^3</m> be a curve.
@@ -137,6 +137,30 @@
     </statement>
   </activity>
   
+  <p>Curvature describes how a curve is curving within the tangent-normal plane 
+  (i.e. the plane spanned by <m>\vec{T}</m> and <m>\vec{N}</m>).  We need a different quantity,
+  which we call <term>torsion</term>, to describe how this plane itself is changing.
+  </p>
 
+  <definition xml:id="def-torsion">
+    <statement>
+      <p>
+        Let <m>\vec{r}:\R \rightarrow \R^3</m> be a curve.
+        The <term>torsion</term> of <m>\vec{r}</m>, denoted <m>\kappa</m>, 
+        is the magnitude of the derivative of the binormal vector 
+        <md> \tau = \left|\frac{d\vec{B}}{ds}\right|</md>
+      </p>
+    </statement>
+  </definition>
+
+  <p>Recall from the Frenet-Serret formula that <m>\frac{d\vec{B}}{ds}=-\tau \vec{N}</m>, so one
+  way to compute the torsion is <md>\tau = -\frac{d\vec{B}}{ds}\cdot \vec{N}</md>.
+  </p>
+  <p>
+    Similar to <xref ref="thm-curvature"/>, it is possible to find an expression for <m>\tau</m>
+    in terms of the original parameterization, but it is neither enlightening nor useful, so we
+    mention it here but do not prove it:
+    <md>\tau = \frac{(\vec{r}^\prime \times \vec{r}^{\prime \prime})\cdot \vec{r}^{\prime \prime \prime}}{|\vec{r}^\prime \timex \vec{r}^{\prime \prime}|^2}</md>.
+  </p>
 
 </section>
