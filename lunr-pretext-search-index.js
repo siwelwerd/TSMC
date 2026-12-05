@@ -1546,7 +1546,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.5",
   "title": "Curvature and Acceleration",
-  "body": " Curvature and Acceleration  Given a curve , it is often helpful to consider its acceleration within the TNB frame.  As we do in studying circular motion in physics, we will write for the speed. Then, recalling , , which we can rearrange to write . Computing the derivative, we have So we have shown the following.    Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .      Let be a curve. The curvature of , denoted , is the magnitude of its acceleration due to its shape; that is, the acceleration of the arc length parameterization of the curve.         Note that the arc length parameterization is precisely that with constant unit speed . Thus , so there is no tangential component of acceleration. Therefore the magnitude of acceleration is simply , which we compute as .    While the curvature has a nice form in terms of the arc length parameterization, recall that it is often difficult or impossible to reparameterize in terms of arc length.    Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .      We can write the normal component of acceleration as .           Compute the curvature for the circle for a fixed positive number .    As a consequence, we see that for constant speed circular motion, the acceleration is .    Since a circle of radius has constant curvature , we can think of the curvature of an arbitrary curve as telling us the radius of the circle that best approximates the shape of that curve.      Compute the curvature of the helix .    "
+  "body": " Curvature and Acceleration  Given a curve , it is often helpful to consider its acceleration within the TNB frame.  As we do in studying circular motion in physics, we will write for the speed. Then, recalling , , which we can rearrange to write . Computing the derivative, we have So we have shown the following.    Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .      Let be a curve. The curvature of , denoted , is the magnitude of its acceleration due to its shape; that is, the acceleration of the arc length parameterization of the curve.         Note that the arc length parameterization is precisely that with constant unit speed . Thus , so there is no tangential component of acceleration. Therefore the magnitude of acceleration is simply , which we compute as .    While the curvature has a nice form in terms of the arc length parameterization, recall that it is often difficult or impossible to reparameterize in terms of arc length.    Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .      We can write the normal component of acceleration as .           Compute the curvature for the circle for a fixed positive number .    As a consequence, we see that for constant speed circular motion, the acceleration is .    Since a circle of radius has constant curvature , we can think of the curvature of an arbitrary curve as telling us the radius of the circle that best approximates the shape of that curve.      Compute the curvature of the helix .    Curvature describes how a curve is curving within the tangent-normal plane (i.e. the plane spanned by and ). We need a different quantity, which we call torsion , to describe how this plane itself is changing.    Let be a curve. The torsion of , denoted , is the magnitude of the derivative of the binormal vector     Recall from the Frenet-Serret formula that , so one way to compute the torsion is .  Similar to , it is possible to find an expression for in terms of the original parameterization, but it is neither enlightening nor useful, so we mention it here but do not prove it: .  "
 },
 {
   "id": "sec-curvature-4",
@@ -1576,9 +1576,9 @@ var ptx_lunr_docs = [
   "body": "     Note that the arc length parameterization is precisely that with constant unit speed . Thus , so there is no tangential component of acceleration. Therefore the magnitude of acceleration is simply , which we compute as .   "
 },
 {
-  "id": "sec-curvature-8",
+  "id": "thm-curvature",
   "level": "2",
-  "url": "sec-curvature.html#sec-curvature-8",
+  "url": "sec-curvature.html#thm-curvature",
   "type": "Theorem",
   "number": "2.5.4",
   "title": "",
@@ -1619,6 +1619,24 @@ var ptx_lunr_docs = [
   "number": "2.5.8",
   "title": "",
   "body": "  Compute the curvature of the helix .   "
+},
+{
+  "id": "sec-curvature-14",
+  "level": "2",
+  "url": "sec-curvature.html#sec-curvature-14",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "torsion "
+},
+{
+  "id": "def-torsion",
+  "level": "2",
+  "url": "sec-curvature.html#def-torsion",
+  "type": "Definition",
+  "number": "2.5.9",
+  "title": "",
+  "body": "  Let be a curve. The torsion of , denoted , is the magnitude of the derivative of the binormal vector    "
 },
 {
   "id": "appendix-set-builder",
@@ -2113,7 +2131,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "B.4",
   "title": "Problem Set 4",
-  "body": " Problem Set 4     Find the length of the helix on the interval .      Compute each of the following.      .       .       .       Compute the TNB frame for the curve .      Consider the curve .     Compute the curvature.      At what point does the curve have maximum curvature?      "
+  "body": " Problem Set 4     Find the length of the helix on the interval .      Compute each of the following:                    .       Compute the TNB frame for the curve .      Consider the curve .     Compute the curvature.      At what point does the curve have maximum curvature?      "
 },
 {
   "id": "appendix-problem-setr-2-1",
@@ -2131,7 +2149,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "B.4.2",
   "title": "",
-  "body": "  Compute each of the following.      .       .       .    "
+  "body": "  Compute each of the following:                    .    "
 },
 {
   "id": "appendix-problem-setr-2-3",

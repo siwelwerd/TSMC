@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.5.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical">
+<div class="para">Let <span class="process-math">\(\vec{r}:\R \rightarrow \R^3\)</span> be a curve. Then the curvature can be written as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\kappa (t) = \dfrac{|\vec{T}^\prime(t)|}{|\vec{r}^\prime(t)|}
+\end{equation*}
+</div>
+<div class="para">and also</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\kappa(t) = \dfrac{|\vec{r}^\prime(t)\times\vec{r}^{\prime \prime}(t)|}{|\vec{r}^\prime(t)|}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-curvature-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.5.4"><a tabindex="-1" href="#thm-curvature" title="Copy heading and permalink for Theorem 2.5.4" aria-label="Copy heading and permalink for Theorem 2.5.4">🔗</a></div>
+</article>
+<details class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical">
+<div class="para">The first formula follows from the chain rule:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left|\frac{dT}{dt}\right| = \left| \frac{dT}{ds}\right| \left|\frac{ds}{dt}\right| = \kappa |\vec{r}^\prime(t)|\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-curvature-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">For the second formula, we compute</div>
+<div class="displaymath process-math">
+\begin{align*}
+\vec{r}^\prime(t) \times \vec{r}^{\prime \prime}(t) \amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+v(t)|\vec{T}^\prime(t)| \vec{N}\right)\\
+\amp = (v(t)\vec{T}) \times \left(v^\prime(t)\vec{T}+\kappa (v(t))^2 \vec{N}\right)\\
+\amp = \kappa (v(t))^3 \vec{B}
+\end{align*}
+</div>
+<div class="para">Taking the magnitude and rearranging yields</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\kappa = \frac{|\vec{r}^\prime(t) \times \vec{r}^{\prime \prime}(t)|}{(v(t))^3} = \frac{|\vec{r}^\prime(t) \times \vec{r}^{\prime \prime}(t)|}{|\vec{r}^\prime(t)|^3}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-curvature-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.5.4.1"><a tabindex="-1" href="#thm-curvature-2" title="Copy heading and permalink for Proof 2.5.4.1" aria-label="Copy heading and permalink for Proof 2.5.4.1">🔗</a></div>
+</article></details><span class="incontext"><a class="internal" href="sec-curvature.html#thm-curvature">In Context</a></span>
+</body>
+</html>
