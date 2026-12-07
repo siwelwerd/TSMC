@@ -160,7 +160,7 @@
     Similar to <xref ref="thm-curvature"/>, it is possible to find an expression for <m>\tau</m>
     in terms of the original parameterization, but it is neither enlightening nor useful, so we
     mention it here but do not prove it:
-    <md>\tau = \frac{(\vec{r}^\prime \times \vec{r}^{\prime \prime})\cdot \vec{r}^{\prime \prime \prime}}{|\vec{r}^\prime \timex \vec{r}^{\prime \prime}|^2}</md>.
+    <md>\tau = \frac{(\vec{r}^\prime \times \vec{r}^{\prime \prime})\cdot \vec{r}^{\prime \prime \prime}}{|\vec{r}^\prime \times \vec{r}^{\prime \prime}|^2}</md>.
   </p>
 
 </section>
