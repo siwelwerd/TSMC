@@ -1639,6 +1639,60 @@ var ptx_lunr_docs = [
   "body": "  Let be a curve. The torsion of , denoted , is the magnitude of the derivative of the binormal vector    "
 },
 {
+  "id": "sec-multivariable",
+  "level": "1",
+  "url": "sec-multivariable.html",
+  "type": "Section",
+  "number": "3.1",
+  "title": "Multivariable",
+  "body": " Multivariable  In the previous chapter we learned about functions , which we called vector-valued functions. In this chapter, we will explore functions .    A function for some is called a multivariable function .     We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).     A very common situation is a function of two variables . In this case we often write (analagous to how we might write a regular function as ), and can draw a 3-dimensional picture of the graph.   The graph of      Note that the graph of a two variable function in is a surface .  One way to try to understand what the graph of a multivariable function looks like is to make a 2D plot of what are colloquially called contours.   A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.    "
+},
+{
+  "id": "def-multivariable-function",
+  "level": "2",
+  "url": "sec-multivariable.html#def-multivariable-function",
+  "type": "Definition",
+  "number": "3.1.1",
+  "title": "",
+  "body": "  A function for some is called a multivariable function .   "
+},
+{
+  "id": "sec-multivariable-4",
+  "level": "2",
+  "url": "sec-multivariable.html#sec-multivariable-4",
+  "type": "Example",
+  "number": "3.1.2",
+  "title": "",
+  "body": " We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).    "
+},
+{
+  "id": "figure-3d-graph-ex1",
+  "level": "2",
+  "url": "sec-multivariable.html#figure-3d-graph-ex1",
+  "type": "Figure",
+  "number": "3.1.3",
+  "title": "",
+  "body": " The graph of     "
+},
+{
+  "id": "sec-multivariable-7",
+  "level": "2",
+  "url": "sec-multivariable.html#sec-multivariable-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "surface "
+},
+{
+  "id": "fig-contour",
+  "level": "2",
+  "url": "sec-multivariable.html#fig-contour",
+  "type": "Figure",
+  "number": "3.1.4",
+  "title": "",
+  "body": " A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.   "
+},
+{
   "id": "appendix-set-builder",
   "level": "1",
   "url": "appendix-set-builder.html",
