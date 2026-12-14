@@ -1645,7 +1645,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Multivariable",
-  "body": " Multivariable  In the previous chapter we learned about functions , which we called vector-valued functions. In this chapter, we will explore functions .    A function for some is called a multivariable function .     We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).     A very common situation is a function of two variables . In this case we often write (analagous to how we might write a regular function as ), and can draw a 3-dimensional picture of the graph.   The graph of      Note that the graph of a two variable function in is a surface .  One way to try to understand what the graph of a multivariable function looks like is to make a 2D plot of what are colloquially called contours.   A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.    "
+  "body": " Multivariable  In the previous chapter we learned about functions , which we called vector-valued functions. In this chapter, we will explore functions .    A function for some is called a multivariable function .     We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).     A very common situation is a function of two variables . In this case we often write (analagous to how we might write a regular function as ), and can draw a 3-dimensional picture of the graph.   The graph of      Note that the graph of a two variable function in is a surface .  One way to try to understand what the graph of a multivariable function looks like is to make a 2D plot of what are colloquially called contours.   A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.    In addition to functions like , we also can investigate surfaces defined implicitly as using many of the same techniques.   For a surface , the traces are the two dimensional plots where one of the variables is held constant.  For example, the -traces is a plot containing graphs of the curves for a selection of fixed values of .  When , the -traces are the level curves of the function .     Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.    "
 },
 {
   "id": "def-multivariable-function",
@@ -1693,29 +1693,20 @@ var ptx_lunr_docs = [
   "body": " A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.   "
 },
 {
-  "id": "sec-multivariable-10",
-  "level": "2",
-  "url": "sec-multivariable.html#sec-multivariable-10",
-  "type": "Activity",
-  "number": "3.1.5",
-  "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
-},
-{
   "id": "sec-multivariable-11",
   "level": "2",
   "url": "sec-multivariable.html#sec-multivariable-11",
-  "type": "Activity",
-  "number": "3.1.6",
+  "type": "Definition",
+  "number": "3.1.5",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": " For a surface , the traces are the two dimensional plots where one of the variables is held constant.  For example, the -traces is a plot containing graphs of the curves for a selection of fixed values of .  When , the -traces are the level curves of the function .  "
 },
 {
   "id": "sec-multivariable-12",
   "level": "2",
   "url": "sec-multivariable.html#sec-multivariable-12",
   "type": "Activity",
-  "number": "3.1.7",
+  "number": "3.1.6",
   "title": "",
   "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
 },
@@ -1724,7 +1715,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-multivariable.html#sec-multivariable-13",
   "type": "Activity",
-  "number": "3.1.8",
+  "number": "3.1.7",
   "title": "",
   "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
 },
@@ -1733,7 +1724,25 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-multivariable.html#sec-multivariable-14",
   "type": "Activity",
+  "number": "3.1.8",
+  "title": "",
+  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+},
+{
+  "id": "sec-multivariable-15",
+  "level": "2",
+  "url": "sec-multivariable.html#sec-multivariable-15",
+  "type": "Activity",
   "number": "3.1.9",
+  "title": "",
+  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+},
+{
+  "id": "sec-multivariable-16",
+  "level": "2",
+  "url": "sec-multivariable.html#sec-multivariable-16",
+  "type": "Activity",
+  "number": "3.1.10",
   "title": "",
   "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
 },
