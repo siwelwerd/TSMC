@@ -45,7 +45,7 @@
 
   <observation>
     <statement>
-      <md>\kappa = \left|\frac{dT}{ds}\right|</md>
+      <md>\kappa = \left|\frac{d\vec{T}}{ds}\right|</md>
     </statement>
     <proof>
       <p>
@@ -71,13 +71,13 @@
         Then the curvature can be written as
         <md>\kappa (t) = \dfrac{|\vec{T}^\prime(t)|}{|\vec{r}^\prime(t)|}</md>
         and also
-        <md>\kappa(t) = \dfrac{|\vec{r}^\prime(t)\times\vec{r}^{\prime \prime}(t)|}{|\vec{r}^\prime(t)|}</md>.
+        <md>\kappa(t) = \dfrac{|\vec{r}^\prime(t)\times\vec{r}^{\prime \prime}(t)|}{|\vec{r}^\prime(t)|^3}</md>.
       </p>
     </statement>
     <proof>
       <p>
         The first formula follows from the chain rule:
-          <md> \left|\frac{dT}{dt}\right| = \left| \frac{dT}{ds}\right| \left|\frac{ds}{dt}\right| = \kappa |\vec{r}^\prime(t)|</md>.
+          <md> \left|\frac{d\vec{T}}{dt}\right| = \left| \frac{d\vec{T}}{ds}\right| \left|\frac{ds}{dt}\right| = \kappa |\vec{r}^\prime(t)|</md>.
       </p>
       <p>
         For the second formula, we compute

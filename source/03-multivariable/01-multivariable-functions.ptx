@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-multivariable" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Multivariable</title>
+
+  <p>
+    In the previous chapter we learned about functions <m>\R \rightarrow \R^n</m>,
+    which we called vector-valued functions.  In this chapter, we will explore
+    functions <m>\R^n \rightarrow \R</m>.
+  </p>
+
+  <definition xml:id="def-multivariable-function">
+    <statement>
+      <p>
+          A function <m>f: \R^n \rightarrow \R</m> for some <m>n</m> is called
+          a <term>multivariable function</term>.
+      </p>
+    </statement>
+  </definition>
+
+  <example>
+    <p>
+      We work with multivariable functions every day.
+    </p>
+    <ol>
+      <li>
+        <p>For every point <m>(x,y)</m> in the U.S., we can define a function
+          <m>T(x,y)</m> to be the current temperature at that point.
+        </p>
+      </li>
+      <li>
+        <p>For every point <m>(x,y)</m> in California, we can define a function
+          <m>h(x,y)</m> to be the height above sea level of that point.
+        </p>
+      </li>
+      <li>
+        <p>
+          For constants <m>n</m> and <m>R</m> We can define a function 
+          <m>P(V,T)=nR\frac{T}{V}</m>. This function describes the pressure
+          of <m>n</m> moles of an ideal gas as a function of its temperature <m>T</m>
+          and volume <m>V</m> (<m>R</m> is the ideal gas constant, roughly <m>8.314 \frac{m^3\cdot P}{K\cdot mol}</m>).
+        </p>
+      </li>
+    </ol>
+  </example>
+
+  <p>A very common situation is a function of two variables <m>f(x,y): \R^2 \rightarrow \R</m>.
+    In this case we often write <m>z=f(x,y)</m> (analagous to how we might write a regular function
+    as <m>y=g(x)</m>), and can draw a 3-dimensional picture of the graph.
+  </p>
+
+  <figure xml:id="figure-3d-graph-ex1">
+    <caption>The graph of <m>z=x^2+y^2</m></caption>
+    <image width="60%">
+      <sageplot variant="3d">
+        var('x,y')
+        g = lambda x,y: x^2+y^2 if x^2+y^2 &lt; 1 else NaN
+        plot3d(g,(x,-1,1),(y,-1,1),color="lightblue",opacity=0.8,plot_points=[400,400])
+      </sageplot>
+    </image>
+  </figure>
+
+  <p>Note that the graph of a two variable function in <m>\R^3</m> is a <term>surface</term>.
+  </p>
+
+  <p>One way to try to understand what the graph of a multivariable function looks like
+  is to make a 2D plot of what are colloquially called contours.</p>
+  <figure xml:id="fig-contour">
+    <caption>A contour map of a well known location in California.  The lines are isohypses, or contours,
+    which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.</caption>
+    <image source="yosemite-valley-contours.png"/>
+  </figure>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider the surface <m>x^2+y^2+4z^2=4</m>
+      </p>
+    </introduction>
+    <task>
+      <p>
+        Draw the <m>xy</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>xz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>yz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the surface. 
+      </p>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider the surface <m>x^2+y^2-z^2=1</m>
+      </p>
+    </introduction>
+    <task>
+      <p>
+        Draw the <m>xy</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>xz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>yz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the surface. 
+      </p>
+    </task>
+  </activity>
+
+    <activity>
+    <introduction>
+      <p>
+        Consider the surface <m>x^2-9y^2-9z^2=9</m>
+      </p>
+    </introduction>
+    <task>
+      <p>
+        Draw the <m>xy</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>xz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>yz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the surface. 
+      </p>
+    </task>
+  </activity>
+
+   <activity>
+    <introduction>
+      <p>
+        Consider the surface <m>x=y^2+z^2</m>
+      </p>
+    </introduction>
+    <task>
+      <p>
+        Draw the <m>xy</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>xz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>yz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the surface. 
+      </p>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider the surface <m>z=x^2-y^2</m>
+      </p>
+    </introduction>
+    <task>
+      <p>
+        Draw the <m>xy</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>xz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the <m>yz</m>-traces.
+      </p>
+    </task>
+    <task>
+      <p>
+        Draw the surface. 
+      </p>
+    </task>
+  </activity>
+
+
+</section>
