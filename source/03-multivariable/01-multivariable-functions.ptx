@@ -71,6 +71,23 @@
     <image source="yosemite-valley-contours.png"/>
   </figure>
 
+  <p>In addition to functions like <m>z=f(x,y)</m>, we also can investigate
+    surfaces defined implicitly as <m>F(x,y,z)=0</m> using many of the same
+    techniques.
+  </p>
+
+  <definition>
+    <p>For a surface <m>F(x,y,z)=0</m>, the <term>traces</term> are the 
+    two dimensional plots where one of the variables is held constant.
+    </p>
+    <p>For example, the <m>xy</m>-traces is a plot containing graphs
+    of the curves <m>F(x,y,c)=0</m> for a selection of fixed values of <m>c</m>.
+    </p>
+    <p>When <m>z=f(x,y)</m>, the <m>xy</m>-traces are the level curves of
+    the function <m>f(x,y)</m>.
+    </p>
+  </definition>
+
   <activity>
     <introduction>
       <p>
