@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="appendix-project1" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Project 1 <mdash/> Kepler's Laws</title>
+
+  <p>In this project you will prove the first two of Kepler's laws.</p>
+  <theorem xml:id="thm-Kepler">
+    <title>Kepler's Laws</title>
+    <statement>
+      <p>
+        <ol>
+          <li>
+            <p>
+              The orbit of a planet is an ellipse with the sun at one focus.
+            </p>
+          </li>
+          <li>
+            <p>
+              The position vector pointing from the sun to the planet 
+              sweeps out equal areas in equal time.
+            </p>
+          </li>
+          <li>
+            <p>
+              If <m>T</m> is the period of orbit and <m>a</m> is the length of the
+              semimajor axis of the elliptical orbit, then
+              <md>T^2 = \left(\dfrac{4\pi^2}{GM}\right)a^3</md>
+              where <m>G</m> is the universal gravitational constant and <m>M</m>
+              is the mass of the sun.
+            </p>
+          </li>
+        </ol>
+        
+      </p>
+    </statement>
+  </theorem>
+
+  <p>To begin, we choose the convenient reference frame of the sun being
+  at the origin, and let <m>\vec{r}(t)</m> represent the orbit of a planet.
+  As in physics, define
+  <md>\hat{r}=\hat{r}(t)=\dfrac{\vec{r}(t)}{|\vec{r}(t)|}</md>.
+  That is, <m>\hat{r}</m> is a unit vector pointing from the planet towards the sun (origin).
+  </p>
+  <p>Let us set the following constants:
+    <ul>
+      <li><p><m>G</m> is the universal gravitational constant.</p></li>
+      <li><p><m>M</m> is the mass of the sun.</p></li>
+      <li><p><m>m</m> is the mass of the planet.</p></li>
+    </ul>
+  </p>
+  <exercise xml:id="ex-proj1-acceleration">
+    <p>Use Newton's law of universal gravitation to write an expression
+    for <m>\vec{r}^{\prime \prime}(t)</m>.
+    </p>
+  </exercise>
+
+  <p>We now introduce the concept of <term>angular momentum</term>: define
+  <md>\vec{L}=\vec{r}(t) \times m\vec{r}^\prime(t)</md>.
+  That is, angular momentum is the cross product of position and momentum.
+  </p>
+
+  <exercise>
+    <p>Show that angular momentum is constant; that is, <m>\dfrac{d\vec{L}}{dt}=0</m>.
+    </p>
+  </exercise>
+
+  <p>Note that as a consequence, we see that <m>\vec{r}(t)</m> and <m>\vec{r}^\prime(t)</m>
+    always lie in the same plane; that is, the orbit of the planet lies in a fixed plane.
+    Without loss of generality we will take this to be the <m>xy</m>-plane.
+  </p>
+  <p>
+    Again similar to physics, let <m>r(t)=|\vec{r}(t)|</m> and let 
+    <m>\theta(t)</m> represent the angle from the <m>x</m>-axis.
+  </p>
+  <p>Now, we consider the area <m>A</m> swept out by the planet's orbit.
+  Then <m>\frac{dA}{d\theta}=\frac{1}{2}r^2</m>.
+  </p>
+  <exercise>
+    <p>Use the chain rule to show that <md>\frac{dA}{dt}=\frac{1}{2}r(t)^2\theta^\prime(t)</md>.
+    </p>
+  </exercise> 
+
+  <p>The statement that the orbit sweeps out equal area with equal time is precisely
+  saying that <m>\frac{dA}{dT}</m> is constant.  Thus, we need to show that the 
+  quantity <m>r^2\theta^\prime</m> is constant.
+  </p>
+  <p>
+    Note that in terms of <m>\theta</m>, we have <m>\hat{r}=\langle \cos(\theta), \sin(\theta), 0\rangle</m>.
+    We can also define <m>\hat{\theta}=\langle -\sin(\theta), \cos(\theta), 0\rangle</m>.
+  </p>
+  <exercise>
+    <task>
+      <p>Show that <m>\hat{r}</m> and <m>\hat{\theta}</m> are orthogonal.
+      </p>
+    </task>
+    <task>
+      <p>Compute  <m>\frac{d\hat{r}}{d\theta}</m> in terms of <m>\hat{\theta}</m>.
+      </p>
+    </task>
+    <task xml:id="ex-proj1-dtheta-hat">
+      <p>Compute  <m>\frac{d\hat{\theta}}{d\theta}</m> in terms of <m>\hat{r}</m>.
+      </p>
+    </task>
+  </exercise>
+  <exercise xml:id="ex-proj1-L">
+    <p>Show that <m>\vec{L}=mr^2\theta^\prime(\hat{r}\times\hat{\theta})</m>,
+    and as a consequence <m>|\vec{L}|=mr^2\theta^\prime</m>.
+    </p>
+  </exercise>
+
+  <p>We will use <m>L</m> to represent the constant <m>L=|\vec{L}|=mr^2\theta^\prime</m>.
+  </p>
+
+  <exercise>
+    <p>Conclude that <m>\frac{dA}{dt}</m> is constant, proving Kepler's second law.</p>
+  </exercise>
+
+  <p>Now we turn our attention to the first law.  Let <m>\vec{v}(t)=\vec{r}^\prime(t)</m> be
+  the velocity vector.
+  </p>
+  
+  <exercise>
+    <p>Use the chain rule and the expression for <m>L</m> derived in 
+    <xref ref="ex-proj1-acceleration"/> to show that 
+    <md>\frac{d\vec{v}}{dt}=\frac{L}{mr^2}\frac{d\vec{v}}{d\theta}</md>.
+    </p>
+  </exercise>
+
+  <exercise>
+    <p>Noting that <m>\vec{v}^\prime=\vec{r}^{\prime \prime}</m>, use
+      the result of <xref ref="ex-proj1-acceleration"/> to show that
+    <md>\frac{d\vec{v}}{d\theta}=-\frac{mMG}{L}\hat{r}</md>.
+    </p>
+  </exercise>
+
+  <exercise>
+    <p>
+      Use your computation from <xref ref="ex-proj1-dtheta-hat"/> to show that
+      <md>\vec{v}=\frac{mMG}{L}\hat{\theta}+\vec{C}</md>
+      for some constant vector <m>\vec{C}</m>
+    </p>
+  </exercise>
+
+  <p>While we have fixed the sun as the origin of our coordinate system,
+    we have not yet specified the orientation (i.e. which way in the orbital 
+    plane is <q>left</q> and which way is <q>up</q>).  We now choose
+    <q>up</q> to be parallel to <m>\vec{C}</m>, and letting
+    <m>e=\frac{L}{m^2MG}|\vec{C}|</m>, we then have 
+    <m>\vec{C}=\frac{m^2MG}{L}e\hat{j}</m>.
+  </p>
+
+  <exercise>
+    <task>
+      <p>
+        Show that <md>\vec{L}=\frac{m^2MG}{L}r(1+e\cos(\theta))\hat{k}</md>.
+      </p>
+    </task>
+    <task>
+      <p>
+        Conclude that <md>r=\frac{L^2}{m^2MG} \frac{1}{1+e\cos(\theta)}</md>.
+      </p>
+    </task>
+  </exercise>
+
+  Kepler's first law is now an immediate consequence of the following.
+  <exercise>
+    <p>Show that the polar curve <m>r=\frac{p}{1+e\cos(\theta)}</m> is 
+    an ellipse for any constant <m>p</m> and a constant <m>e</m> with <m>|e|\lt1</m>.
+    </p>
+  </exercise>
+
+  <remark>
+    <p>If <m>e \geq 1</m> the shape of the curve is a parabola or hyperbola; 
+    objects on these trajectories do not <q>orbit</q> in the traditional
+    sense of the word, but enter the solar system and then leave.
+    </p>
+  </remark>
+
+  <p>The proof of Kepler's third law is mostly an exercise in plane geometry
+  now that we know what path the planets trace out.  Kepler actually derived
+  this empirically from observational data.
+  </p>
+
+  
+</section>
