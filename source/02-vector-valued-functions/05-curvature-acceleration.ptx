@@ -113,6 +113,15 @@
         for a fixed positive number <m>R</m>.
       </p>
     </statement>
+    <solution>
+      <p>
+        <m>\vec{r}^\prime(t)=R\langle -\sin(t),\cos(t),0\rangle</m> (with <m>|\vec{r}^\prime(t)|=R</m>)
+        and <m>\vec{r}^{\prime \prime}(t)=R\langle -\cos(t), -sin(t), 0\rangle</m>.
+        Since <m>\vec{r}^\prime</m> and <m>\vec{r}^{\prime \prime}</m> are orthogonal and each has
+        magnitude <m>R</m>, we have <m>|\vec{r}^\prime \times \vec{r}^{\prime \prime}|=R^2</m>,
+        so <m>\kappa = \frac{R^2}{R^3}=\frac{1}{R}</m>.
+      </p>
+    </solution>
   </activity>
 
   <p>
@@ -135,6 +144,14 @@
         Compute the curvature of the helix <m>\vec{r}(t)=\langle \cos(t), \sin(t), t \rangle</m>.
       </p>
     </statement>
+    <solution>
+      <p><m>\vec{r}^\prime = \langle -\sin(t), \cos(t), 1\rangle</m> with <m>|\vec{r}^\prime(t)|=\sqrt{2}</m>,
+      and <m>\vec{r}^{\prime \prime} = \langle -\cos(t), -\sin(t), 0\rangle</m>
+      so <m>\vec{r}^\prime \times \vec{r}^{\prime \prime} = \langle \sin(t), -\cos(t), 1 \rangle</m>
+      and <m>|\vec{r}^\prime \times \vec{r}^{\prime \prime}|=\sqrt{2}</m>.
+      Then <md>\kappa = \frac{|\vec{r}^\prime \times \vec{r}^{\prime \prime}|}{|\vec{r}^\prime(t)|^3}=\frac{\sqrt{2}}{(\sqrt{2})^3}=\frac{1}{2}</md>.
+      </p>
+    </solution>
   </activity>
   
   <p>Curvature describes how a curve is curving within the tangent-normal plane 

@@ -1,0 +1,10 @@
+<diagram dimensions="(300,300)" margins="5"  xmlns="https://prefigure.org">
+  <definition>f(x,z)=x^2+4*z^2</definition>
+  <definition>a=2.5</definition>
+  <coordinates bbox="(-a,-a,a,a)">
+    <grid-axes xlabel="x" ylabel="z"/>
+    <repeat parameter="y=0..4">
+      <contour function="f" k="4-(y/2)^2" stroke="blue"/>
+    </repeat>
+  </coordinates>
+</diagram>

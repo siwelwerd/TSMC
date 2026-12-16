@@ -95,24 +95,59 @@
       </p>
     </introduction>
     <task>
-      <p>
-        Draw the <m>xy</m>-traces.
-      </p>
+      <statement>
+        <p>
+          Draw the <m>xy</m>-traces.
+        </p>
+      </statement>
+      <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xy">
+              <xi:include href="prefigure/ellipsoid-xy.xml"/>
+            </prefigure>
+          </image>
+      </solution>
     </task>
     <task>
-      <p>
-        Draw the <m>xz</m>-traces.
-      </p>
+      <statement>
+        <p>
+          Draw the <m>xz</m>-traces.
+        </p>
+      </statement>
+      <solution>
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xz">
+            <xi:include href="prefigure/ellipsoid-xz.xml"/>
+          </prefigure>
+        </image>
+      </solution>
     </task>
     <task>
-      <p>
-        Draw the <m>yz</m>-traces.
-      </p>
+      <statement>
+        <p>
+          Draw the <m>yz</m>-traces.
+        </p>
+      </statement>
+            <solution>
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-yz">
+            <xi:include href="prefigure/ellipsoid-yz.xml"/>
+          </prefigure>
+        </image>
+      </solution>
     </task>
     <task>
       <p>
         Draw the surface. 
       </p>
+      <solution>
+        <image width="60%">
+          <sageplot variant="3d">
+            var('x,y,z')
+            implicit_plot3d(x^2+y^2+4*z^2-4,(-2,2),(-2,2),(-2,2))
+          </sageplot>
+        </image>
+      </solution>
     </task>
   </activity>
 

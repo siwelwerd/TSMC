@@ -47,6 +47,17 @@
         compute the unit tangent and unit normal vectors.
       </p>
     </statement>
+    <solution>
+      <p>
+        <md>\vec{r}^\prime(t)=\langle -\sin(t), \cos(t),0\rangle</md>.
+        This is already a unit vector, so 
+        <md>\vec{T}(t)=\langle -\sin(t), \cos(t),0\rangle</md>.
+        We compute
+        <md>\vec{T}^\prime(t)=\langle -\cos(t), -\sin(t),0\rangle</md>.
+        This is also already a unit vector, so
+        <md>\vec{N}(t)=\langle -\cos(t), -\sin(t),0\rangle</md>.
+      </p>
+    </solution>
   </activity>
 
   <activity>
@@ -56,6 +67,30 @@
         compute the unit tangent and unit normal vectors.
       </p>
     </statement>
+    <solution>
+      <p>
+        Compute 
+        <md> 
+          <mrow> \vec{r}^\prime(t) \amp =\langle e^t(\cos(t)-\sin(t)), \sqrt{2}e^t, e^t(\sin(t)+\cos(t))</mrow>
+          <mrow> \amp =e^t \langle \cos(t)-\sin(t), \sqrt{2}, \sin(t)+\cos(t)\rangle</mrow>
+        </md>.
+        Then 
+        <md>|\vec{r}^\prime(t)|=e^t \sqrt{(\cos(t)-\sin(t))^2+(\sqrt{2})^2+(\cos(t)+\sin(t))^2}=2e^t</md>.
+        So
+        <md>\vec{T}(t)=\frac{\vec{r}^\prime(t)}{|\vec{r}^\prime(t)|}
+        = \frac{1}{2}\langle \cos(t)-\sin(t), \sqrt{2}, \sin(t)+\cos(t)\rangle</md>.
+        Now we compute
+        <md>
+        \vec{T}^\prime(t)=\frac{1}{2}\langle -sin(t)-\cos(t),0,\cos(t)-\sin(t)\rangle</md>
+        and
+        <md>
+        |\vec{T}^\prime(t)|=\frac{1}{2}\sqrt{ (-sin(t)-\cos(t))^2+0+(\cos(t)-\sin(t))^2} = \frac{\sqrt{2}}{2}=\frac{1}{\sqrt{2}}
+        </md>.
+        Then
+        <md>\vec{N}(t)=\frac{\vec{T}^\prime(t)}{|\vec{T}^\prime(t)|} =\frac{1}{\sqrt{2}}\langle -sin(t)-\cos(t),0,\cos(t)-\sin(t)\rangle </md>.
+      </p>
+    </solution>
+
   </activity>
 
   <p>To describe any point in <m>\R^3</m>, we need 3 directions (like <m>\hat{i}</m>, 
@@ -98,6 +133,16 @@
         compute the unit binormal vector.
       </p>
     </statement>
+    <solution>
+      <p>
+        Above we computed 
+        <md>
+          <mrow> \vec{T}(t) \amp =\langle -\sin(t), \cos(t),0\rangle </mrow>
+          <mrow> \vec{N}(t)\amp =\langle -\cos(t), -\sin(t),0\rangle</mrow>
+        </md>.
+        Then <m>\vec{B}(t)=\vec{T}(t) \times \vec{N}(t) = \langle 0,0,1\rangle </m>.
+      </p>
+    </solution>
   </activity>
 
   <activity>
@@ -107,6 +152,21 @@
         compute the unit binormal vector.
       </p>
     </statement>
+    <solution>
+      <p>
+        Above we computed 
+        <md>
+          <mrow> \vec{T}(t) \amp = \frac{1}{2}\langle \cos(t)-\sin(t), \sqrt{2}, \sin(t)+\cos(t)\rangle</mrow>
+          <mrow> \vec{N}(t) \amp = \frac{1}{\sqrt{2}}\langle -\sin(t)-\cos(t),0,\cos(t)-\sin(t)\rangle </mrow>
+        </md>.
+        Then 
+        <md>
+          <mrow>\vec{B}(t) \amp =\vec{T}(t) \times \vec{N}(t) </mrow>
+          <mrow> \amp = \frac{1}{2\sqrt{2}}\left((\sqrt{2}(\cos(t)-\sin(t)))\hat{i}-(2)\hat{j}+(\sqrt{2}(\sin(t)+\cos(t)))\hat{k}\right) </mrow>.
+          <mrow> \amp = \langle \frac{1}{2}(\cos(t)-\sin(t)), -\frac{1}{\sqrt{2}}, \frac{1}{2}(\sin(t)+\cos(t))\rangle </mrow>
+        </md>
+      </p>
+    </solution>
   </activity>
 
   <definition xml:id="def-TNB">
