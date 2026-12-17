@@ -1429,7 +1429,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.4",
   "title": "The TNB Frame",
-  "body": " The TNB Frame  A curve is often used to represent the path of an object. In applications, we often want to know things about the objects motion from the perspective of the object, such as: what direction is it traveling? How is it turning? How is it rotating?  To answer these kinds of questions we will develop what is called the TNB frame .    The unit tangent vector  is given by .      The unit normal vector  is given by .    From the definitions, it is immediate that and are unit vectors, and that is tangent to the curve.  To see that is actually normal , note that , so differentiating we have . In otherwords, is orthogonal to , so since and are parallel, and are orthogonal as well.    For the curve , compute the unit tangent and unit normal vectors.      For the curve , compute the unit tangent and unit normal vectors.    To describe any point in , we need 3 directions (like , , and ). So in addition to and , we need a third vector.    The unit binormal vector  is given by .      The vectors , , and form an orthonormal frame ; that is, they are each orthogonal to each other and are each unit vectors.    We previously saw that and are unit vectors which are orthogonal to each other. Then by , is also a unit vector, and since it is a cross product of and it is orthogonal to both of those vectors by construction.      For the curve , compute the unit binormal vector.      For the curve , compute the unit binormal vector.      The vectors , , and are called the TNB frame or the Frenet frame .    Suppose now that our curve is parameterized by arclength (so that it moves with unit speed). Then , so we have .    Let be a curve parameterized by arclength. The Frenet-Serret formulas describe the derivatives of , , and in the TNB frame. There exist constants and such that .    Set . Then by definition of , we have , so we see .  Now we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Thus we see that is orthogonal to both and , so it must be parallel to . So we define , and we thus have .  Finally we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Now, since and are orthogonal, we have . Differentiating this yields . Therefore we see      is called the curvature and is called the torsion . We will study these more in the next section.   "
+  "body": " The TNB Frame  A curve is often used to represent the path of an object. In applications, we often want to know things about the objects motion from the perspective of the object, such as: what direction is it traveling? How is it turning? How is it rotating?  To answer these kinds of questions we will develop what is called the TNB frame .    The unit tangent vector  is given by .      The unit normal vector  is given by .    From the definitions, it is immediate that and are unit vectors, and that is tangent to the curve.  To see that is actually normal , note that , so differentiating we have . In otherwords, is orthogonal to , so since and are parallel, and are orthogonal as well.    For the curve , compute the unit tangent and unit normal vectors.     . This is already a unit vector, so . We compute . This is also already a unit vector, so .      For the curve , compute the unit tangent and unit normal vectors.    Compute . Then . So . Now we compute and . Then .    To describe any point in , we need 3 directions (like , , and ). So in addition to and , we need a third vector.    The unit binormal vector  is given by .      The vectors , , and form an orthonormal frame ; that is, they are each orthogonal to each other and are each unit vectors.    We previously saw that and are unit vectors which are orthogonal to each other. Then by , is also a unit vector, and since it is a cross product of and it is orthogonal to both of those vectors by construction.      For the curve , compute the unit binormal vector.    Above we computed . Then .      For the curve , compute the unit binormal vector.    Above we computed . Then       The vectors , , and are called the TNB frame or the Frenet frame .    Suppose now that our curve is parameterized by arclength (so that it moves with unit speed). Then , so we have .    Let be a curve parameterized by arclength. The Frenet-Serret formulas describe the derivatives of , , and in the TNB frame. There exist constants and such that .    Set . Then by definition of , we have , so we see .  Now we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Thus we see that is orthogonal to both and , so it must be parallel to . So we define , and we thus have .  Finally we consider , which is a unit vector orthogonal to both and . As a unit vector, we have . Differentiating yields , so we see that . Next, since and are orthogonal, we have . Differentiating this yields . Now, since and are orthogonal, we have . Differentiating this yields . Therefore we see      is called the curvature and is called the torsion . We will study these more in the next section.   "
 },
 {
   "id": "sec-TNB-3",
@@ -1465,7 +1465,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.4.3",
   "title": "",
-  "body": "  For the curve , compute the unit tangent and unit normal vectors.   "
+  "body": "  For the curve , compute the unit tangent and unit normal vectors.     . This is already a unit vector, so . We compute . This is also already a unit vector, so .   "
 },
 {
   "id": "sec-TNB-9",
@@ -1474,7 +1474,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.4.4",
   "title": "",
-  "body": "  For the curve , compute the unit tangent and unit normal vectors.   "
+  "body": "  For the curve , compute the unit tangent and unit normal vectors.    Compute . Then . So . Now we compute and . Then .   "
 },
 {
   "id": "def-B",
@@ -1501,7 +1501,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.4.7",
   "title": "",
-  "body": "  For the curve , compute the unit binormal vector.   "
+  "body": "  For the curve , compute the unit binormal vector.    Above we computed . Then .   "
 },
 {
   "id": "sec-TNB-14",
@@ -1510,7 +1510,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.4.8",
   "title": "",
-  "body": "  For the curve , compute the unit binormal vector.   "
+  "body": "  For the curve , compute the unit binormal vector.    Above we computed . Then    "
 },
 {
   "id": "def-TNB",
@@ -1546,7 +1546,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.5",
   "title": "Curvature and Acceleration",
-  "body": " Curvature and Acceleration  Given a curve , it is often helpful to consider its acceleration within the TNB frame.  As we do in studying circular motion in physics, we will write for the speed. Then, recalling , , which we can rearrange to write . Computing the derivative, we have So we have shown the following.    Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .      Let be a curve. The curvature of , denoted , is the magnitude of its acceleration due to its shape; that is, the acceleration of the arc length parameterization of the curve.         Note that the arc length parameterization is precisely that with constant unit speed . Thus , so there is no tangential component of acceleration. Therefore the magnitude of acceleration is simply , which we compute as .    While the curvature has a nice form in terms of the arc length parameterization, recall that it is often difficult or impossible to reparameterize in terms of arc length.    Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .      We can write the normal component of acceleration as .           Compute the curvature for the circle for a fixed positive number .    As a consequence, we see that for constant speed circular motion, the acceleration is .    Since a circle of radius has constant curvature , we can think of the curvature of an arbitrary curve as telling us the radius of the circle that best approximates the shape of that curve.      Compute the curvature of the helix .    Curvature describes how a curve is curving within the tangent-normal plane (i.e. the plane spanned by and ). We need a different quantity, which we call torsion , to describe how this plane itself is changing.    Let be a curve. The torsion of , denoted , is the magnitude of the derivative of the binormal vector     Recall from the Frenet-Serret formula that , so one way to compute the torsion is .  Similar to , it is possible to find an expression for in terms of the original parameterization, but it is neither enlightening nor useful, so we mention it here but do not prove it: .  "
+  "body": " Curvature and Acceleration  Given a curve , it is often helpful to consider its acceleration within the TNB frame.  As we do in studying circular motion in physics, we will write for the speed. Then, recalling , , which we can rearrange to write . Computing the derivative, we have So we have shown the following.    Let be a curve. Then the acceleration vector lies in the plane spanned by and . In particular, the tangential component of acceleration is the derivative of speed , and the normal component is .      Let be a curve. The curvature of , denoted , is the magnitude of its acceleration due to its shape; that is, the acceleration of the arc length parameterization of the curve.         Note that the arc length parameterization is precisely that with constant unit speed . Thus , so there is no tangential component of acceleration. Therefore the magnitude of acceleration is simply , which we compute as .    While the curvature has a nice form in terms of the arc length parameterization, recall that it is often difficult or impossible to reparameterize in terms of arc length.    Let be a curve. Then the curvature can be written as and also .    The first formula follows from the chain rule: .  For the second formula, we compute Taking the magnitude and rearranging yields .      We can write the normal component of acceleration as .           Compute the curvature for the circle for a fixed positive number .     (with ) and . Since and are orthogonal and each has magnitude , we have , so .    As a consequence, we see that for constant speed circular motion, the acceleration is .    Since a circle of radius has constant curvature , we can think of the curvature of an arbitrary curve as telling us the radius of the circle that best approximates the shape of that curve.      Compute the curvature of the helix .    with , and so and . Then .    Curvature describes how a curve is curving within the tangent-normal plane (i.e. the plane spanned by and ). We need a different quantity, which we call torsion , to describe how this plane itself is changing.    Let be a curve. The torsion of , denoted , is the magnitude of the derivative of the binormal vector     Recall from the Frenet-Serret formula that , so one way to compute the torsion is .  Similar to , it is possible to find an expression for in terms of the original parameterization, but it is neither enlightening nor useful, so we mention it here but do not prove it: .  "
 },
 {
   "id": "sec-curvature-4",
@@ -1600,7 +1600,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.5.6",
   "title": "",
-  "body": "  Compute the curvature for the circle for a fixed positive number .   "
+  "body": "  Compute the curvature for the circle for a fixed positive number .     (with ) and . Since and are orthogonal and each has magnitude , we have , so .   "
 },
 {
   "id": "sec-curvature-12",
@@ -1618,7 +1618,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "2.5.8",
   "title": "",
-  "body": "  Compute the curvature of the helix .   "
+  "body": "  Compute the curvature of the helix .    with , and so and . Then .   "
 },
 {
   "id": "sec-curvature-14",
@@ -1645,7 +1645,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Multivariable",
-  "body": " Multivariable  In the previous chapter we learned about functions , which we called vector-valued functions. In this chapter, we will explore functions .    A function for some is called a multivariable function .     We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).     A very common situation is a function of two variables . In this case we often write (analagous to how we might write a regular function as ), and can draw a 3-dimensional picture of the graph.   The graph of      Note that the graph of a two variable function in is a surface .  One way to try to understand what the graph of a multivariable function looks like is to make a 2D plot of what are colloquially called contours.   A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.    In addition to functions like , we also can investigate surfaces defined implicitly as using many of the same techniques.   For a surface , the traces are the two dimensional plots where one of the variables is held constant.  For example, the -traces is a plot containing graphs of the curves for a selection of fixed values of .  When , the -traces are the level curves of the function .     Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.      Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.    "
+  "body": " Multivariable  In the previous chapter we learned about functions , which we called vector-valued functions. In this chapter, we will explore functions .    A function for some is called a multivariable function .     We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and , we can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).     A very common situation is a function of two variables . In this case we often write (analagous to how we might write a regular function as ), and can draw a 3-dimensional picture of the graph.   The graph of      Note that the graph of a two variable function in is a surface .  One way to try to understand what the graph of a multivariable function looks like is to make a 2D plot of what are colloquially called contours.   A contour map of a well known location in California. The lines are isohypses, or contours, which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.    In addition to functions like , we also can investigate surfaces defined implicitly as using many of the same techniques.   For a surface , the traces are the two dimensional plots where one of the variables is held constant.  For example, the -traces is a plot containing graphs of the curves for a selection of fixed values of .  When , the -traces are the level curves of the function .     Consider the surface      Draw the -traces.       f(x,y)=x^2+y^2  a=2.5               Draw the -traces.       f(x,z)=x^2+4*z^2  a=2.5               Draw the -traces.       f(y,z)=y^2+4*z^2  a=2.5               Draw the surface.            Consider the surface      Draw the -traces.       f(x,y)=x^2+y^2  a=3               Draw the -traces.       f(x,z)=x^2-z^2  a=5               Draw the -traces.       f(y,z)=y^2-z^2  a=5               Draw the surface.            Consider the surface      Draw the -traces.       f(x,y)=x^2-9*y^2  a=9               Draw the -traces.       f(x,z)=x^2-9*z^2  a=9               Draw the -traces.       f(y,z)=-9*y^2-9*z^2  a=3               Draw the surface.            Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.     Draw the surface.            Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.     Draw the surface.          "
 },
 {
   "id": "def-multivariable-function",
@@ -1663,7 +1663,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.1.2",
   "title": "",
-  "body": " We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and We can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).    "
+  "body": " We work with multivariable functions every day.    For every point in the U.S., we can define a function to be the current temperature at that point.    For every point in California, we can define a function to be the height above sea level of that point.    For constants and , we can define a function . This function describes the pressure of moles of an ideal gas as a function of its temperature and volume ( is the ideal gas constant, roughly ).    "
 },
 {
   "id": "figure-3d-graph-ex1",
@@ -1708,7 +1708,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "3.1.6",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": "  Consider the surface      Draw the -traces.       f(x,y)=x^2+y^2  a=2.5               Draw the -traces.       f(x,z)=x^2+4*z^2  a=2.5               Draw the -traces.       f(y,z)=y^2+4*z^2  a=2.5               Draw the surface.         "
 },
 {
   "id": "sec-multivariable-13",
@@ -1717,7 +1717,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "3.1.7",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": "  Consider the surface      Draw the -traces.       f(x,y)=x^2+y^2  a=3               Draw the -traces.       f(x,z)=x^2-z^2  a=5               Draw the -traces.       f(y,z)=y^2-z^2  a=5               Draw the surface.         "
 },
 {
   "id": "sec-multivariable-14",
@@ -1726,7 +1726,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "3.1.8",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": "  Consider the surface      Draw the -traces.       f(x,y)=x^2-9*y^2  a=9               Draw the -traces.       f(x,z)=x^2-9*z^2  a=9               Draw the -traces.       f(y,z)=-9*y^2-9*z^2  a=3               Draw the surface.         "
 },
 {
   "id": "sec-multivariable-15",
@@ -1735,7 +1735,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "3.1.9",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.     Draw the surface.         "
 },
 {
   "id": "sec-multivariable-16",
@@ -1744,7 +1744,7 @@ var ptx_lunr_docs = [
   "type": "Activity",
   "number": "3.1.10",
   "title": "",
-  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.    Draw the surface.   "
+  "body": "  Consider the surface     Draw the -traces.    Draw the -traces.    Draw the -traces.     Draw the surface.         "
 },
 {
   "id": "appendix-set-builder",
