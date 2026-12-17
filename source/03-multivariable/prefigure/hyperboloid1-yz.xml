@@ -1,0 +1,10 @@
+<diagram dimensions="(300,300)" margins="5"  xmlns="https://prefigure.org">
+  <definition>f(y,z)=y^2-z^2</definition>
+  <definition>a=5</definition>
+  <coordinates bbox="(-a,-a,a,a)">
+    <grid-axes xlabel="y" ylabel="z"/>
+    <repeat parameter="x=-3..3">
+      <contour function="f" k="1-x^2" stroke="blue"/>
+    </repeat>
+  </coordinates>
+</diagram>
