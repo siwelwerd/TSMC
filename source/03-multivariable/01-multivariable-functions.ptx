@@ -35,7 +35,7 @@
       </li>
       <li>
         <p>
-          For constants <m>n</m> and <m>R</m> We can define a function 
+          For constants <m>n</m> and <m>R</m>, we can define a function 
           <m>P(V,T)=nR\frac{T}{V}</m>. This function describes the pressure
           of <m>n</m> moles of an ideal gas as a function of its temperature <m>T</m>
           and volume <m>V</m> (<m>R</m> is the ideal gas constant, roughly <m>8.314 \frac{m^3\cdot P}{K\cdot mol}</m>).
@@ -225,20 +225,47 @@
       </p>
     </introduction>
     <task>
-      <p>
-        Draw the <m>xy</m>-traces.
-      </p>
+      <statement>
+        <p>
+          Draw the <m>xy</m>-traces.
+        </p>
+      </statement>
+      <solution>
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xy">
+            <xi:include href="prefigure/hyperboloid2-xy.xml"/>
+          </prefigure>
+        </image>
+      </solution>
     </task>
     <task>
-      <p>
-        Draw the <m>xz</m>-traces.
-      </p>
+      <statement>
+        <p>
+          Draw the <m>xz</m>-traces.
+        </p>
+      </statement>
+      <solution>
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xz">
+            <xi:include href="prefigure/hyperboloid2-xz.xml"/>
+          </prefigure>
+        </image>
+      </solution>
     </task>
     <task>
-      <p>
-        Draw the <m>yz</m>-traces.
-      </p>
-    </task>
+      <statement>
+        <p>
+          Draw the <m>yz</m>-traces.
+        </p>
+      </statement>
+      <solution>
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-yz">
+            <xi:include href="prefigure/hyperboloid2-yz.xml"/>
+          </prefigure>
+        </image>
+      </solution>
+    </task> 
     <task>
       <statement>
         <p>

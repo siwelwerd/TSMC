@@ -1,0 +1,10 @@
+<diagram dimensions="(300,300)" margins="5"  xmlns="https://prefigure.org">
+  <definition>f(y,z)=-9*y^2-9*z^2</definition>
+  <definition>a=3</definition>
+  <coordinates bbox="(-a,-a,a,a)">
+    <grid-axes xlabel="y" ylabel="z"/>
+    <repeat parameter="x=-9..9">
+      <contour function="f" k="9-x^2" stroke="blue"/>
+    </repeat>
+  </coordinates>
+</diagram>
