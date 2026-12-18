@@ -1,363 +1,455 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-multivariable" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Multivariable</title>
-
-  <p>
-    In the previous chapter we learned about functions <m>\R \rightarrow \R^n</m>,
-    which we called vector-valued functions.  In this chapter, we will explore
-    functions <m>\R^n \rightarrow \R</m>.
-  </p>
-
-  <definition xml:id="def-multivariable-function">
-    <statement>
-      <p>
-          A function <m>f: \R^n \rightarrow \R</m> for some <m>n</m> is called
-          a <term>multivariable function</term>.
-      </p>
-    </statement>
-  </definition>
-
-  <example>
+  <title>Multivariable Functions</title>
+  <introduction>
     <p>
-      We work with multivariable functions every day.
+      In the previous chapter we learned about functions <m>\R \rightarrow \R^n</m>,
+      which we called vector-valued functions.  In this chapter, we will explore
+      functions <m>\R^n \rightarrow \R</m>.
     </p>
-    <ol>
-      <li>
-        <p>For every point <m>(x,y)</m> in the U.S., we can define a function
-          <m>T(x,y)</m> to be the current temperature at that point.
-        </p>
-      </li>
-      <li>
-        <p>For every point <m>(x,y)</m> in California, we can define a function
-          <m>h(x,y)</m> to be the height above sea level of that point.
-        </p>
-      </li>
-      <li>
+
+    <definition xml:id="def-multivariable-function">
+      <statement>
         <p>
-          For constants <m>n</m> and <m>R</m>, we can define a function 
-          <m>P(V,T)=nR\frac{T}{V}</m>. This function describes the pressure
-          of <m>n</m> moles of an ideal gas as a function of its temperature <m>T</m>
-          and volume <m>V</m> (<m>R</m> is the ideal gas constant, roughly <m>8.314 \frac{m^3\cdot P}{K\cdot mol}</m>).
+            A function <m>f: \R^n \rightarrow \R</m> for some <m>n</m> is called
+            a <term>multivariable function</term>.
         </p>
-      </li>
-    </ol>
-  </example>
+      </statement>
+    </definition>
 
-  <p>A very common situation is a function of two variables <m>f(x,y): \R^2 \rightarrow \R</m>.
-    In this case we often write <m>z=f(x,y)</m> (analagous to how we might write a regular function
-    as <m>y=g(x)</m>), and can draw a 3-dimensional picture of the graph.
-  </p>
-
-  <figure xml:id="figure-3d-graph-ex1">
-    <caption>The graph of <m>z=x^2+y^2</m></caption>
-    <image width="60%">
-      <sageplot variant="3d">
-        var('x,y')
-        g = lambda x,y: x^2+y^2 if x^2+y^2 &lt; 1 else NaN
-        plot3d(g,(x,-1,1),(y,-1,1),color="lightblue",opacity=0.8,plot_points=[400,400])
-      </sageplot>
-    </image>
-  </figure>
-
-  <p>Note that the graph of a two variable function in <m>\R^3</m> is a <term>surface</term>.
-  </p>
-
-  <p>One way to try to understand what the graph of a multivariable function looks like
-  is to make a 2D plot of what are colloquially called contours.</p>
-  <figure xml:id="fig-contour">
-    <caption>A contour map of a well known location in California.  The lines are isohypses, or contours,
-    which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.</caption>
-    <image source="yosemite-valley-contours.png"/>
-  </figure>
-
-  <p>In addition to functions like <m>z=f(x,y)</m>, we also can investigate
-    surfaces defined implicitly as <m>F(x,y,z)=0</m> using many of the same
-    techniques.
-  </p>
-
-  <definition>
-    <p>For a surface <m>F(x,y,z)=0</m>, the <term>traces</term> are the 
-    two dimensional plots where one of the variables is held constant.
-    </p>
-    <p>For example, the <m>xy</m>-traces is a plot containing graphs
-    of the curves <m>F(x,y,c)=0</m> for a selection of fixed values of <m>c</m>.
-    </p>
-    <p>When <m>z=f(x,y)</m>, the <m>xy</m>-traces are the level curves of
-    the function <m>f(x,y)</m>.
-    </p>
-  </definition>
-
-  <activity>
-    <introduction>
+    <example>
       <p>
-        Consider the surface <m>x^2+y^2+4z^2=4</m>
+        We work with multivariable functions every day.
       </p>
-    </introduction>
-    <task>
-      <statement>
-        <p>
-          Draw the <m>xy</m>-traces.
-        </p>
-      </statement>
-      <solution>
-          <image>
-            <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xy">
-              <xi:include href="prefigure/ellipsoid-xy.xml"/>
-            </prefigure>
-          </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the <m>xz</m>-traces.
-        </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xz">
-            <xi:include href="prefigure/ellipsoid-xz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the <m>yz</m>-traces.
-        </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-yz">
-            <xi:include href="prefigure/ellipsoid-yz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the surface. 
-        </p>
-      </statement>
-      <solution>
-        <image width="60%">
-          <sageplot variant="3d">
-            var('x,y,z')
-            implicit_plot3d(x^2+y^2+4*z^2-4,(-2,2),(-2,2),(-2,2))
-          </sageplot>
-        </image>
-      </solution>
-    </task>
-  </activity>
+      <ol>
+        <li>
+          <p>For every point <m>(x,y)</m> in the U.S., we can define a function
+            <m>T(x,y)</m> to be the current temperature at that point.
+          </p>
+        </li>
+        <li>
+          <p>For every point <m>(x,y)</m> in California, we can define a function
+            <m>h(x,y)</m> to be the height above sea level of that point.
+          </p>
+        </li>
+        <li>
+          <p>
+            For constants <m>n</m> and <m>R</m>, we can define a function 
+            <m>P(V,T)=nR\frac{T}{V}</m>. This function describes the pressure
+            of <m>n</m> moles of an ideal gas as a function of its temperature <m>T</m>
+            and volume <m>V</m> (<m>R</m> is the ideal gas constant, roughly <m>8.314 \frac{m^3\cdot P}{K\cdot mol}</m>).
+          </p>
+        </li>
+      </ol>
+    </example>
 
-  <activity>
-    <introduction>
-      <p>
-        Consider the surface <m>x^2+y^2-z^2=1</m>
+    <p>A very common situation is a function of two variables <m>f(x,y): \R^2 \rightarrow \R</m>.
+      In this case we often write <m>z=f(x,y)</m> (analagous to how we might write a regular function
+      as <m>y=g(x)</m>), and can draw a 3-dimensional picture of the graph.
+    </p>
+
+    <figure xml:id="figure-3d-graph-ex1">
+      <caption>The graph of <m>z=x^2+y^2</m></caption>
+      <image width="60%">
+        <sageplot variant="3d">
+          var('x,y')
+          g = lambda x,y: x^2+y^2 if x^2+y^2 &lt; 1 else NaN
+          plot3d(g,(x,-1,1),(y,-1,1),color="lightblue",opacity=0.8,plot_points=[400,400])
+        </sageplot>
+      </image>
+    </figure>
+
+    <p>Note that the graph of a two variable function in <m>\R^3</m> is a <term>surface</term>.
+    </p>
+
+    <p>One way to try to understand what the graph of a multivariable function looks like
+    is to make a 2D plot of what are colloquially called contours.</p>
+    <figure xml:id="fig-contour">
+      <caption>A contour map of a well known location in California.  The lines are isohypses, or contours,
+      which connect points of the same elevation. On this map each contour is spaced 50m of elevation apart.</caption>
+      <image source="yosemite-valley-contours.png"/>
+    </figure>
+
+    <p>In addition to functions like <m>z=f(x,y)</m>, we also can investigate
+      surfaces defined implicitly as <m>F(x,y,z)=0</m> using many of the same
+      techniques.
+    </p>
+
+    <definition>
+      <p>For a surface <m>F(x,y,z)=0</m>, the <term>traces</term> are the 
+      two dimensional plots where one of the variables is held constant.
       </p>
-    </introduction>
-    <task>
+      <p>For example, the <m>xy</m>-traces is a plot containing graphs
+      of the curves <m>F(x,y,c)=0</m> for a selection of fixed values of <m>c</m>.
+      </p>
+      <p>When <m>z=f(x,y)</m>, the <m>xy</m>-traces are the level curves of
+      the function <m>f(x,y)</m>.
+      </p>
+    </definition>
+  </introduction>
+
+  <subsection>
+    <title>Quadric Surfaces</title>
+
+    <p>We will use <term>quadric surfaces</term> to explore how traces
+    can help us graph functions.
+    </p>
+
+    <definition xml:id="def-quadric-surface">
       <statement>
         <p>
-          Draw the <m>xy</m>-traces.
+          A <term>quadric surface</term> is a surface in <m>\R^3</m> defined
+          by a degree two polynomial <m>F(x,y,z)=0</m>.
         </p>
       </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-xy">
-            <xi:include href="prefigure/hyperboloid1-xy.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the <m>xz</m>-traces.
-        </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-xz">
-            <xi:include href="prefigure/hyperboloid1-xz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the <m>yz</m>-traces.
-        </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-yz">
-            <xi:include href="prefigure/hyperboloid1-yz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
-        <p>
-          Draw the surface. 
-        </p>
-      </statement>
-      <solution>
-        <image width="60%">
-          <sageplot variant="3d">
-            var('x,y,z')
-            implicit_plot3d(x^2+y^2-z^2-1,(-3,3),(-3,3),(-3,3),region=9-x^2-y^2,plot_points=100)
-          </sageplot>
-        </image>
-      </solution>
-    </task>
-  </activity>
+    </definition>
 
     <activity>
-    <introduction>
-      <p>
-        Consider the surface <m>x^2-9y^2-9z^2=9</m>
-      </p>
-    </introduction>
-    <task>
-      <statement>
+      <introduction>
+        <p>
+          Consider the surface <m>x^2+y^2+4z^2=4</m>
+        </p>
+      </introduction>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xy</m>-traces.
+          </p>
+        </statement>
+        <solution>
+            <image>
+              <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xy">
+                <xi:include href="prefigure/ellipsoid-xy.xml"/>
+              </prefigure>
+            </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-xz">
+              <xi:include href="prefigure/ellipsoid-xz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>yz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-ellipsoid-yz">
+              <xi:include href="prefigure/ellipsoid-yz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the surface. 
+          </p>
+        </statement>
+        <solution>
+          <image width="60%">
+            <sageplot variant="3d">
+              var('x,y,z')
+              implicit_plot3d(x^2+y^2+4*z^2-4,(-2,2),(-2,2),(-2,2))
+            </sageplot>
+          </image>
+        </solution>
+      </task>
+    </activity>
+
+    <activity>
+      <introduction>
+        <p>
+          Consider the surface <m>x^2+y^2-z^2=1</m>
+        </p>
+      </introduction>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xy</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-xy">
+              <xi:include href="prefigure/hyperboloid1-xy.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-xz">
+              <xi:include href="prefigure/hyperboloid1-xz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>yz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid1-yz">
+              <xi:include href="prefigure/hyperboloid1-yz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the surface. 
+          </p>
+        </statement>
+        <solution>
+          <image width="60%">
+            <sageplot variant="3d">
+              var('x,y,z')
+              implicit_plot3d(x^2+y^2-z^2-1,(-3,3),(-3,3),(-3,3),region=9-x^2-y^2,plot_points=100)
+            </sageplot>
+          </image>
+        </solution>
+      </task>
+    </activity>
+
+      <activity>
+      <introduction>
+        <p>
+          Consider the surface <m>x^2-9y^2-9z^2=9</m>
+        </p>
+      </introduction>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xy</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xy">
+              <xi:include href="prefigure/hyperboloid2-xy.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>xz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xz">
+              <xi:include href="prefigure/hyperboloid2-xz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the <m>yz</m>-traces.
+          </p>
+        </statement>
+        <solution>
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-yz">
+              <xi:include href="prefigure/hyperboloid2-yz.xml"/>
+            </prefigure>
+          </image>
+        </solution>
+      </task> 
+      <task>
+        <statement>
+          <p>
+            Draw the surface. 
+          </p>
+        </statement>
+        <solution>
+          <image width="60%">
+            <sageplot variant="3d">
+              var('x,y,z')
+              implicit_plot3d(x^2-9*y^2-9*z^2-9,(-6,6),(-6,6),(-6,6),plot_points=100)
+            </sageplot>
+          </image>
+        </solution>
+      </task>
+    </activity>
+
+    <activity>
+      <introduction>
+        <p>
+          Consider the surface <m>x=y^2+z^2</m>
+        </p>
+      </introduction>
+      <task>
         <p>
           Draw the <m>xy</m>-traces.
         </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xy">
-            <xi:include href="prefigure/hyperboloid2-xy.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
+      </task>
+      <task>
         <p>
           Draw the <m>xz</m>-traces.
         </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-xz">
-            <xi:include href="prefigure/hyperboloid2-xz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task>
-    <task>
-      <statement>
+      </task>
+      <task>
         <p>
           Draw the <m>yz</m>-traces.
         </p>
-      </statement>
-      <solution>
-        <image>
-          <prefigure xmlns="https://prefigure.org" label="prefigure-hyperboloid2-yz">
-            <xi:include href="prefigure/hyperboloid2-yz.xml"/>
-          </prefigure>
-        </image>
-      </solution>
-    </task> 
-    <task>
-      <statement>
-        <p>
-          Draw the surface. 
-        </p>
-      </statement>
-      <solution>
-        <image width="60%">
-          <sageplot variant="3d">
-            var('x,y,z')
-            implicit_plot3d(x^2-9*y^2-9*z^2-9,(-6,6),(-6,6),(-6,6),plot_points=100)
-          </sageplot>
-        </image>
-      </solution>
-    </task>
-  </activity>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the surface. 
+          </p>
+        </statement>
+        <solution>
+          <image width="60%">
+            <sageplot variant="3d">
+              var('x,y,z')
+              implicit_plot3d(y^2+z^2-x,(-2,2),(-2,2),(-2,2),region=4-y^2-z^2,plot_points=100)
+            </sageplot>
+          </image>
+        </solution>
+      </task>
+    </activity>
 
-   <activity>
-    <introduction>
-      <p>
-        Consider the surface <m>x=y^2+z^2</m>
-      </p>
-    </introduction>
-    <task>
-      <p>
-        Draw the <m>xy</m>-traces.
-      </p>
-    </task>
-    <task>
-      <p>
-        Draw the <m>xz</m>-traces.
-      </p>
-    </task>
-    <task>
-      <p>
-        Draw the <m>yz</m>-traces.
-      </p>
-    </task>
-    <task>
-      <statement>
+    <activity>
+      <introduction>
         <p>
-          Draw the surface. 
+          Consider the surface <m>z=x^2-y^2</m>
         </p>
-      </statement>
-      <solution>
-        <image width="60%">
-          <sageplot variant="3d">
-            var('x,y,z')
-            implicit_plot3d(y^2+z^2-x,(-2,2),(-2,2),(-2,2),region=4-y^2-z^2,plot_points=100)
-          </sageplot>
-        </image>
-      </solution>
-    </task>
-  </activity>
+      </introduction>
+      <task>
+        <p>
+          Draw the <m>xy</m>-traces.
+        </p>
+      </task>
+      <task>
+        <p>
+          Draw the <m>xz</m>-traces.
+        </p>
+      </task>
+      <task>
+        <p>
+          Draw the <m>yz</m>-traces.
+        </p>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Draw the surface. 
+          </p>
+        </statement>
+        <solution>
+          <image width="60%">
+            <sageplot variant="3d">
+              var('x,y,z')
+              implicit_plot3d(x^2-y^2-z,(-2,2),(-2,2),(-4,4))
+            </sageplot>
+          </image>
+        </solution>
+      </task>
+    </activity>
+  </subsection>
 
-  <activity>
-    <introduction>
-      <p>
-        Consider the surface <m>z=x^2-y^2</m>
-      </p>
-    </introduction>
-    <task>
-      <p>
-        Draw the <m>xy</m>-traces.
-      </p>
-    </task>
-    <task>
-      <p>
-        Draw the <m>xz</m>-traces.
-      </p>
-    </task>
-    <task>
-      <p>
-        Draw the <m>yz</m>-traces.
-      </p>
-    </task>
-    <task>
+  <subsection xml:id="subsec-planes">
+    <title>Planes</title>
+    <p>Another important category of surfaces we will encounter often
+    is that of a plane.
+    </p>
+
+    <definition xml:id="def-plane">
       <statement>
         <p>
-          Draw the surface. 
+          A <term>plane</term> is a surface in <m>\R^3</m> defined by a linear
+          function
+          <md>Ax+By+Cz=D</md>
         </p>
       </statement>
-      <solution>
-        <image width="60%">
-          <sageplot variant="3d">
-            var('x,y,z')
-            implicit_plot3d(x^2-y^2-z,(-2,2),(-2,2),(-4,4))
-          </sageplot>
-        </image>
-      </solution>
-    </task>
-  </activity>
+    </definition>
+
+    <p>It is often helpful to use vector notation for planes. We will use
+    <m>\vec{X}=\langle x,y,z</m> for a vector containing our variables.
+    </p>
+
+    <theorem xml:id="thm-plane">
+      <statement>
+        <p>
+          A plane <m>Ax+By+Cz=D</m> (with <m>A,B,C</m> not all zero) can
+          be written as <md>(\vec{X}-\vec{P})\cdot\vec{N}=0</md>
+        </p>
+      </statement>
+      <proof>
+        <p>
+          Let <m>\vec{N}=\langle A,B,C \rangle</m>, and let <m>\vec{P}=\langle p_1,p_2,p_3\rangle</m>.
+          Note that since <m>\vec{P}</m> is on the plane, <m>Ap_1+Bp_2+Cp_3=D</m>.
+          Then
+          <md>(\vec{X}-\vec{P})\cdot \vec{N}=\vec{X}\cdot\vec{N}-\vec{P}\cdot\vec{N}=Ax+By+Cz-D</md>.
+        </p>
+      </proof>
+    </theorem>
+
+    <corollary>
+      <statement>
+        <p>
+          If <m>\vec{N}</m> is a normal vector and <m>\vec{P}</m> is any point,
+          <m>(\vec{X}-\vec{P})\cdot\vec{N}=0</m> is the plane with normal
+          vector <m>\vec{N}</m> that contains the point <m>\vec{P}</m>.
+        </p>
+      </statement>
+    </corollary>
+
+    <activity>
+      <statement>
+        <p>
+          Find an equation of the plane with normal vector <m>\langle 2,3,-1\rangle</m>
+          that contains the point <m>\langle 7,1,-3\rangle</m>.
+        </p>
+      </statement>
+    </activity>
+
+    <activity>
+      <statement>
+        <p>
+          Find an equation of the plane that contains the points
+          <m>\langle 2,-1,3 \rangle</m>,
+          <m>\langle 1,0,-2 \rangle</m>, and
+          <m>\langle -3,1,0 \rangle</m>.
+        </p>
+      </statement>
+      <hint>
+        <p>
+          Find two vectors that lie in the plane.
+        </p>
+      </hint>
+    </activity>
+  </subsection>
+
 
 
 </section>

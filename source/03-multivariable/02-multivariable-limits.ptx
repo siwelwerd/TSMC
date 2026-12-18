@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-multivariable-limits" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Limits of Multivariable Functions</title>
+
+  <p>  We would
+  like to extend our usual idea of limits to this setting.  Recall our informal
+  notion of a limit: the limit at a point <m>\vec{P}</m> is <m>L</m> if we can
+  make our function as close to <m>L</m> as we want by restricting to points
+  close to <m>\vec{P}</m>.
+  </p>
+  <p>
+    We can now formalize this:
+  </p>
+  <definition xml:id="def-multivariable-limit">
+    <statement>
+      <p>
+        Let <m>F:\R^n \rightarrow \R</m> be a multivariable function defined on
+        an open ball containing <m>\vec{P}</m> (except possibly at <m>\vec{P}</m>).
+        We say <md>\lim _{\vec{X} \rightarrow \vec{P}} F(\vec{X}) = L</md>
+        if for every <m>\epsilon \gt 0</m> there exists <m>\delta \gt 0</m>
+        such that <m>|F(\vec{X})-L| \lt \epsilon</m> whenever 
+        <m>|\vec{X}-\vec{P}| \lt \delta</m>.
+      </p>
+      <p>
+        If <m>f(x,y): \R^2 \rightarrow \R</m>, we often write
+        <md>\lim _{(x,y) \rightarrow (a,b)} f(x,y)=L</md>
+        meaning for every <m>\epsilon \gt 0</m>, there exists <m>\delta \gt 0</m>
+        such that <m>|f(x,y)-L|\lt \epsilon</m> whenever <m>(x,y) \in B_{\epsilon}((a,b))</m>,
+        i.e. whenever <m>(x,y)</m> is in the disc of radius <m>\epsilon</m>
+        centered at <m>(a,b)</m>.
+      </p>
+    </statement>
+  </definition>
+
+  <remark>
+    <p>Compare this to <xref ref="def-limit-vector"/>.</p>
+  </remark>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider <m>f(x,y)=\frac{x^2y^2}{x^2+y^2}</m> near <m>(0,0)</m>.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          Show that <m>\left|\frac{y^2}{x^2+y^2}\right| \leq 1</m>
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Show that <m>\left|\frac{x^2y^2}{x^2+y^2}\right| \leq x^2</m>.
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Show that <m>\lim_{(x,y)\rightarrow (0,0)} \frac{x^2y^2}{x^2+y^2}=0</m>.
+        </p>
+      </statement>
+    </task>
+  </activity>
+    
+    
+</section>
